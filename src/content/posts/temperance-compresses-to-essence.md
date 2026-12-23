@@ -21,16 +21,16 @@ tags:
 
 In the Thoth deck, card XIV isn't called Temperance. It's called Art.
 
-This distinction matters. Temperance implies moderation — a little of this, a little of that, nothing in excess. But Crowley saw deeper. What happens when you mix fire and water isn't dilution. It's *steam*. A phase transition. Something that didn't exist before.
+This distinction matters. Temperance implies moderation — a little of this, a little of that, nothing in excess. Crowley's Art points elsewhere: mix fire and water and, by analogy, you get *steam* — not dilution, but a third state neither ingredient could perform alone. The analogy earns its keep only if the mixing is actually done.
 
-Chiang Mai compressed everything. The mountain city at the base of Doi Suthep — the seventh chakra guardian — didn't offer space for expansion. It offered the crucible. The narrow streets, the moat-bounded old city, the temple bells at 4am creating interference patterns with the call to prayer from the mosque two streets over.
+Chiang Mai compressed everything. The mountain city at the base of Doi Suthep — which I was reading, that week, as a seventh-chakra guardian — didn't offer space for expansion. It offered the crucible. The narrow streets, the moat-bounded old city, the temple bells at 4am interleaving with the call to prayer from the mosque two streets over.
 
-The vijnanamaya kosha — the wisdom sheath — activates not through accumulation but through compression. You don't gain wisdom by adding knowledge. You gain it by pressurizing experience until the essential separates from the incidental. Like geological pressure creating diamonds from carbon, or espresso from coffee.
+Vijnanamaya kosha — the wisdom sheath in the tradition's language — is my name for what compression felt like from inside. I did not gain wisdom by adding knowledge that fortnight. I pressurized experience until the essential separated from the incidental — like espresso from coffee, and with the same shadow: compress too hard and you do not get essence, you get refusal, everything inconvenient strained out and called clarity.
 
 Art in the Thoth deck shows an androgynous figure pouring between two vessels — but the vessels have changed color. The lion has become white, the eagle red. The opposites haven't compromised. They've *transmuted*. Each has become what the other was, through the act of mixing.
 
-Chiang Mai demanded this: take the Tower's rupture, the Star's naming, the Moon's refraction — and compress them into something *usable*. Not a story about transformation. Transformation itself, rendered into a form that could survive the descent from the mountain back into the world.
+Chiang Mai asked this of me: take the Tower's rupture, the Star's naming, the Moon's refraction — and compress them into something *usable* enough to survive the descent from the mountain back into the world. Not a story about transformation. A form I could carry and test.
 
-Art isn't the creation of beauty. Art is the alchemical compression of experience into essence. Fourteen days. Fourteen — the number of the card. No coincidence in a system that doesn't recognize coincidence.
+Art, that fortnight, was not the creation of beauty. It was compression practised daily — pour, mix, taste, pour again. Fourteen days. Fourteen — the number of the card. I noticed, the way I notice such things; noticing is not evidence, and a system that doesn't recognize coincidence is a system I choose to run, not a law I discovered.
 
-Only synchronicity.
+Synchronicity, as a way of paying attention — and compression, as a way of answering it.

@@ -1,7 +1,7 @@
 ---
 title: Muse-Enneagram Framework Overview
 date: 2025-10-12T00:00:00.000Z
-excerpt: A navigational overview of the Muse-Enneagram Framework — the living system that maps nine Greek Muses to nine Enneagram types through endocrine correspondences, celestial overlays, and consciousness debugging protocols.
+excerpt: A navigational overview of the Muse-Enneagram Framework — a proposed symbolic comparison mapping nine Greek Muses to nine Enneagram types, with endocrine and celestial overlays offered as analogies to test in observation, not as established correspondences.
 featured_image: /cards/sync-muse-framework.webp
 tags:
   - enneagram
@@ -39,13 +39,13 @@ llm:
 
 # Muse-Enneagram Framework Overview
 
-This is a map of maps. The Muse-Enneagram Framework is not a single document but a constellation of interconnected analyses that together describe a nine-fold architecture operating simultaneously across mythological, biological, celestial, and psychological domains.
+This is a map of maps. The Muse-Enneagram Framework is not a single document but a constellation of interconnected analyses proposing a nine-fold comparison across mythological, biological, celestial, and psychological domains. 'Proposing' is the operative word: the comparison is author-derived, and its value is in what it helps you notice, not in a demonstrated shared architecture.
 
 If you are encountering this body of work for the first time, this overview provides the topology. It tells you what connects to what, and why the connections matter.
 
 ## The Core Matrix
 
-At the center of the framework sits the Muse-Enneagram Matrix — a nine-by-nine correspondence table mapping each Greek Muse to an Enneagram type, an endocrine hormone, a constellation, and a set of behavioral patterns.
+At the center of the framework sits the Muse-Enneagram Matrix — a correspondence table pairing each Greek Muse with an Enneagram type, a hormone, a constellation, and a set of behavioral patterns. The pairings are the framework's proposal; the table's neatness is not evidence for them.
 
 The primary correspondences:
 
@@ -79,36 +79,36 @@ The nine-fold endocrine correspondence is a proposed, author-derived Noesis synt
 
 Nine constellations map to nine hormones: Serpens Caput to Melatonin, Ursa Major to Oxytocin, Hercules to Endorphins, Pegasus to Dopamine, Ophiuchus to Cortisol, Bootes to Estrogen, Taurus to Testosterone, Andromeda to Adrenaline, Virgo to Serotonin.
 
-The overlay proposes that constellation visibility windows correlate with hormonal activation cycles — not through astrological causation but through co-arising response to shared gravitational and electromagnetic environmental conditions.
+The overlay invites a weaker, testable-in-a-journal question: do the seasons when a constellation is prominent coincide, in your own log, with the states the framework associates with it? No mechanism — gravitational, electromagnetic, or otherwise — is established for such a correlation, and none should be implied.
 
 ### The Meteor Shower Activation Sequences
 
-Specific meteor showers activate specific Enneagram type patterns. The Leonids (November) activate Type 8 transformation protocols. The Monoceros meteor complex activates Type 5 pattern recognition. These activations appear to correlate with periods of collective psychological intensity matching the associated type's core concerns.
+The framework pairs specific meteor showers with type patterns as a timing analogy: the Leonids (November) with Type 8 themes, the Monoceros complex with Type 5 themes. 'Activate' is the framework's shorthand for 'use this window to observe'; no correlation with collective psychological intensity has been demonstrated.
 
 ## The Debugging Protocols
 
 The framework is not descriptive only. It includes implementation protocols for working with the system:
 
-**Pattern Recognition Training** — Learning to identify which Muse-hormone circuit is currently dominant in your experience. When cortisol is elevated and your perception has narrowed to the tragic, Melpomene is speaking. Naming the pattern does not eliminate it but makes it observable — the first requirement for debugging.
+**Pattern Recognition Training** — Learning to identify which Muse-hormone circuit is currently dominant in your experience. When your perception has narrowed to the tragic — the state this model pictures with cortisol and names Melpomene — naming the pattern makes it observable. Naming the pattern does not eliminate it but makes it observable — the first requirement for debugging.
 
-**Type Movement Tracking** — The Enneagram describes integration and disintegration paths: directions of growth and stress for each type. The framework maps these movements to hormonal shifts, providing a biochemical basis for the observed psychological patterns.
+**Type Movement Tracking** — The Enneagram describes integration and disintegration paths: directions of growth and stress for each type. The framework pictures these movements with hormonal analogies. That is a vocabulary for noticing, not a biochemical basis for the psychological patterns.
 
 **Consciousness Debugging** — Systematic protocols for identifying which layer of the framework is active (chemical, archetypal, celestial, or psychological), which interactions are producing the current state, and which interventions address the appropriate layer.
 
-**Field Coherence Monitoring** — Tracking collective patterns: when multiple people simultaneously report experiences corresponding to the same Muse-hormone circuit, field coherence effects may be active.
+**Field Coherence Monitoring** — Tracking collective patterns: when multiple people simultaneously report similar experiences, that is worth logging as a social fact before reaching for 'field coherence' as an explanation.
 
 ## Entry Points
 
 For biochemistry-oriented readers: start with the proposed Noesis endocrine correspondence and work outward to the Muse mappings.
 
-For psychology-oriented readers: start with the Enneagram type descriptions and work inward to the hormonal substrates.
+For psychology-oriented readers: start with the Enneagram type descriptions and work inward to the hormonal analogies.
 
 For mythology-oriented readers: start with the Muse attributes and work downward to the biological and upward to the celestial.
 
-For pattern-recognition-oriented readers: start with the overlay system and look for convergence points where multiple systems predict the same phenomenon.
+For pattern-recognition-oriented readers: start with the overlay system and look for convergence points — and record the divergences with the same care, since a comparison that cannot fail cannot teach.
 
-The framework does not require belief. It requires observation. Track your chemistry, note your creative states, watch the sky, and document the correspondences. The system will verify or falsify itself through your lived experience.
+The framework does not require belief. It requires observation. Track your chemistry, note your creative states, watch the sky, and document the correspondences. Your lived experience can tell you whether the comparison is useful to you; it cannot by itself verify a cross-domain correspondence, and a run of confirming impressions is exactly what confirmation bias predicts. Log the misses too.
 
 ---
 
-*Nine Muses. Nine types. Nine hormones. Nine constellations. One system, read from nine angles.*
+*Nine Muses. Nine types. A chosen nine hormones, a chosen nine constellations. One comparison, read from nine angles — and answerable to what the log actually shows.*

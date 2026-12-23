@@ -3,7 +3,7 @@ title: Signal, State, Story — The Debug Edition
 date: 2025-09-15T00:00:00.000Z
 revolution: 1
 draft: false
-excerpt: Your body fires a signal at 80ms. Your nervous system locks into a state at 300ms. Your mind constructs a story at 800ms. Most self-work operates exclusively at Story. That's patching the UI while the kernel runs unchecked.
+excerpt: "Signal before state before story: body first, narrative last. Most self-work operates at Story — patching the UI while the kernel runs unchecked. (Millisecond figures in this series are illustrative.)"
 featured_image: /cards/sync-debug-edition.webp
 tags:
   - consciousness
@@ -26,7 +26,7 @@ llm:
 
 # Signal, State, Story — The Debug Edition
 
-Your body fires a signal at approximately 80 milliseconds before your nervous system locks into a state at approximately 300 milliseconds before your mind constructs a story to explain both at approximately 800 milliseconds.
+Your body registers signal before your nervous system settles into a state, and both generally precede the story your mind constructs to explain them. The 80/300/800-millisecond figures used in this series are illustrative ordering, not measured constants.
 
 Most self-work operates exclusively at Story. That is patching the UI while the kernel runs unchecked.
 
@@ -46,27 +46,27 @@ You were not past it. You redecorated a room in a building with a cracked founda
 
 ## The Three Layers
 
-Three layers. Not metaphor — architecture:
+Three layers, in house-model terms:
 
-**Signal (Ba)** — Raw somatic input. Sensation, charge, pre-verbal body telemetry. The body transmitting data before interpretation. Speed: approximately 80 milliseconds.
+**Signal (Ba)** — Raw somatic input. Sensation, charge, pre-verbal body telemetry. The body transmitting data before interpretation.
 
-**State (La)** — Nervous system configuration. Fight, freeze, flow, fawn. Inherited and conditioned grooves. Inertia made electrical — the grooved response pattern activating. Speed: approximately 300 milliseconds.
+**State (La)** — Nervous system configuration. Fight, freeze, flow, fawn. Inherited and conditioned grooves; inertia in operation.
 
-**Story (Kha)** — Post-hoc narrative constructed to explain Signal and State. The observer constructing meaning from what already happened. Speed: approximately 800 milliseconds.
+**Story (Kha)** — Post-hoc narrative constructed to explain Signal and State, where the observer is often found constructing meaning from what already happened — though witness is not reducible to story.
 
-The sequence matters. Signal fires first. State locks in second. Story arrives last and claims it was there the whole time.
+The sequence is a useful ordering, not a relay race with fixed handoffs: signal, state, and story overlap and feed back on one another, and story can prime what signal gets noticed next. Read in the direction this post needs — body before narrative — Story still tends to arrive last and claim it was there the whole time.
 
-This is not speculative. The timing maps to established neuroscience — interoceptive signaling precedes autonomic nervous system state shifts, which precede prefrontal narrative construction. Damasio's somatic marker hypothesis, Porges's polyvagal architecture, Libet's readiness potential work — different vocabularies, same temporal sequence.
+The ordering — interoceptive signaling and autonomic shift generally preceding narrative construction — is consistent with strands of neuroscience, but it is not a single established timing law. Damasio's somatic marker hypothesis, Porges's polyvagal account and Libet's readiness-potential work are different, separately contested vocabularies, not the same temporal sequence.
 
 ## Why Resolution Matters
 
 The operational principle: **the resolution of your intervention determines the resolution of your result.**
 
-Debug at Story and you get Story-level results. New narrative, same somatic configuration. The reframe holds until the body fires its next Signal-State cascade, at which point the narrative gets overwritten by whatever the nervous system actually decided 720 milliseconds earlier.
+Debug at Story and you get Story-level results. New narrative, same somatic configuration. The reframe holds until the body fires its next Signal-State cascade, at which point the narrative gets overwritten by whatever the nervous system already decided.
 
-Debug at State and you get State-level results. This is what somatic experiencing, polyvagal-informed work, and EMDR operate at — changing the nervous system's locked configurations. Meaningfully more effective than Story-layer work, because you are operating upstream.
+Debug at State and you get State-level results. This is what somatic experiencing, polyvagal-informed work, and EMDR operate at — changing the nervous system's locked configurations. Different in kind from Story-layer work, because you are operating upstream; whether it is more effective for a given person is an outcome question this model cannot settle by diagram.
 
-Debug at Signal and you get Signal-level access. This is the least common and the most precise. Reading the body's raw telemetry before the nervous system locks into its groove. At 80 milliseconds, the data is still uninterpreted. You are not working with the pattern yet — you are working with the raw material the pattern is about to organize.
+Debug at Signal and you get Signal-level access. This is the least common and the most precise. Reading the body's raw telemetry before the nervous system locks into its groove. Early, the data is still relatively uninterpreted. You are not working with the pattern yet — you are working with the raw material the pattern is about to organize.
 
 It is the difference between:
 - Arguing with the output (Story)
@@ -99,7 +99,7 @@ And when State is visible, Story stops running on autopilot. Not because you sup
 
 **Dissociation is a layer-specific failure.** The observer over-invests while the body goes offline. Signal stops transmitting — or more precisely, Signal keeps firing but the observer has severed its connection to somatic input. You are running consciousness without a carrier. That is not transcendence — it is a system crash with spiritual branding.
 
-**Freeze is a State-layer lock.** Inertia in its most literal electrical form. The nervous system selects immobilization as its groove, and both Signal (body goes numb, telemetry drops) and Story (mind goes blank or loops) reflect the State rather than generating independent data. The entire triad collapses into a single locked configuration.
+**Freeze is a State-layer lock.** Inertia in one of its starkest forms. The nervous system selects immobilization as its groove, and both Signal (body goes numb, telemetry drops) and Story (mind goes blank or loops) reflect the State rather than generating independent data. The entire triad collapses into a single locked configuration.
 
 **Compulsive action is Signal without observer.** The body fires, inertia grooves into a mobilization pattern, consciousness is absent. The body acts, the nervous system runs its preferred cascade, and awareness catches up afterward with a justification. This is the structure of every "I don't know why I did that" moment.
 
@@ -107,13 +107,13 @@ And when State is visible, Story stops running on autopilot. Not because you sup
 
 This is not competing with established approaches. It is offering a layer model that maps onto them:
 
-**IFS (Internal Family Systems):** Parts are State-Story composites — a locked nervous system configuration with an attached narrative identity. Unburdening is releasing the State lock so the Story can update.
+**IFS (Internal Family Systems):** Parts can be read, in this model, as State-Story composites. That is a mapping for orientation, not IFS's own account.
 
-**Polyvagal Theory:** Maps directly to the State layer. Ventral vagal, sympathetic, dorsal vagal — three State configurations. Porges's contribution is making State visible and nameable. This model asks: what is happening at Signal before the polyvagal state locks in?
+**Polyvagal Theory:** Can be mapped, analogically, to the State layer. Ventral vagal, sympathetic, dorsal vagal — three State configurations. Porges's contribution is making State visible and nameable. This model asks: what is happening at Signal before the polyvagal state locks in?
 
-**Somatic Experiencing:** Operates at the Signal-State boundary. Pendulation, titration, discharge — these are State-layer interventions informed by Signal-layer tracking. Levine's work is essentially: read Signal, interrupt State before it completes its cycle, let the body renegotiate.
+**Somatic Experiencing:** Operates at the Signal-State boundary. Pendulation, titration, discharge — these are State-layer interventions informed by Signal-layer tracking. Levine's work can be read alongside this model as: read Signal, interrupt State before it completes its cycle, let the body renegotiate.
 
-**Jungian Framework:** Shadow work is primarily State-layer material that has been exiled from Story. The shadow is not a narrative you have suppressed — it is a nervous system configuration you have dissociated from. Integration means letting the body transmit what it has been suppressing so the observer can construct a more complete Story.
+**Jungian Framework:** Shadow work can be read, in this model, as State-layer material exiled from Story — not only a suppressed narrative, but also a dissociated configuration. Integration means letting the body transmit what it has been suppressing so the observer can construct a more complete Story.
 
 ## The Practical Entry Point
 
@@ -129,4 +129,4 @@ The resolution of your intervention determines the resolution of your result.
 
 Signal. State. Story.
 
-Most frameworks hand you a better story. This one hands you access to the layer where stories get authored.
+Many frameworks hand you a better story. This one asks for attention at the layer where stories get authored — and lets the story be revised by what is found there.

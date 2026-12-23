@@ -25,7 +25,7 @@ llm:
 
 Reading your type description is intake. Observing your type under pressure is diagnostics.
 
-A personality quiz asks what you identify with. Pressure reveals what you do — the behavioral sequence that fires before identification begins. The sequence runs at approximately three hundred milliseconds. State speed, not story speed. By the time you narrate what happened, you have already executed the defense, already paid the cost, already moved on to the next stimulus without examining the transaction.
+A personality quiz asks what you identify with. Pressure reveals what you do — the behavioral sequence that fires before identification begins. The sequence begins before narration catches up. State speed, not story speed — no single millisecond figure is needed, or accurate, for that. By the time you narrate what happened, you have already executed the defense, already paid the cost, already moved on to the next stimulus without examining the transaction.
 
 This protocol makes the transaction visible.
 
@@ -53,7 +53,7 @@ The event is noise. The class is signal.
 
 By the end of Day 2, you should have six to ten entries. Review them. Look for the category that fires most frequently. Not the category that bothers you the most. The one that fires the most often. Frequency, not intensity, reveals the type's surveillance system — the class of threat it was built to detect.
 
-The surveillance system scans continuously, below conscious awareness, and activates when its specific threshold is crossed. You did not choose this threshold. Your nervous system installed it before your prefrontal cortex was fully myelinated. The trigger log makes the surveillance system's specification visible.
+The surveillance system scans continuously, below conscious awareness, and activates when its specific threshold is crossed. You did not choose this threshold. Much of it was laid down early, before reflective capacities matured — the developmental story is more gradual than any single installation moment. The trigger log makes the surveillance system's specification visible.
 
 ## Days 3-4: Tracing the Defense
 
@@ -67,7 +67,7 @@ Type 1's defense: correct, improve, internally narrate what should have happened
 
 The diagnostic key is speed. Watch for how fast each defense fires.
 
-The fastest defense is the deepest groove. It is the one the nervous system installed first, refined through thousands of repetitions, and optimized until it runs below the threshold of conscious detection. Newer defenses are slow and deliberate — you can feel yourself choosing them. Original defenses are instantaneous — you discover them after the fact, through their consequences.
+The fastest defense is the deepest groove. It is the one the nervous system installed first, refined through thousands of repetitions, and optimized until it runs below the threshold of conscious detection. Newer defenses are slow and deliberate — you can feel yourself choosing them. Original defenses feel instantaneous — you discover them after the fact, through their consequences.
 
 ## Days 5-6: Costing
 

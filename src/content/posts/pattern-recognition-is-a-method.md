@@ -37,7 +37,7 @@ Here is the method. Three lenses. One protocol. No prerequisites except honest o
 
 Mental states behave like system states. When your autonomic baseline shifts, your interpretation shifts with it. A decision made under cortisol load is not the same decision made under parasympathetic regulation — even when the words are identical.
 
-This is not a metaphor. The prefrontal cortex literally reduces its processing bandwidth under sympathetic activation. Your threat-detection filters widen. Your capacity for nuance narrows. The same email reads as informational at 9 AM and as an attack at 4 PM, not because the email changed but because the state interpreting it changed.
+This is physiology as well as metaphor: under strong sympathetic activation, prefrontal function and capacity for nuance are commonly reduced. Your threat-detection filters widen. Your capacity for nuance narrows. The same email reads as informational at 9 AM and as an attack at 4 PM, not because the email changed but because the state interpreting it changed.
 
 The first question is never "What do I think about this?"
 
@@ -70,13 +70,13 @@ But: **"My Type 5 defense just fired. What was the trigger? What is it protectin
 
 Every Enneagram type maps to a specific pattern of over-investment in one function at the expense of others:
 
-Kha-dominant types — like Type 5 — over-observe and under-inhabit. Cortisol-mediated withdrawal disguised as analysis. The defense looks like thinking. It is actually the nervous system running a siege protocol.
+Kha-dominant presentations — like the Type 5 pattern — over-observe and under-inhabit: withdrawal disguised as analysis. The defense looks like thinking; read operationally, it functions like a siege protocol. (The neurotransmitter labels sometimes attached to types are not established mappings and are dropped here.)
 
-Ba-dominant types — like Type 8 — over-act and under-examine. Adrenaline-driven movement disguised as decisiveness. The defense looks like strength. It is actually the nervous system running a pre-emptive strike.
+Ba-dominant presentations — like the Type 8 pattern — over-act and under-examine: movement disguised as decisiveness. The defense looks like strength; read operationally, it functions like a pre-emptive strike.
 
-La-dominant types — like Type 9 — over-stabilize and under-disrupt. Serotonin regulation disguised as equanimity. The defense looks like peace. It is actually the nervous system running an avoidance loop.
+La-dominant presentations — like the Type 9 pattern — over-stabilize and under-disrupt: regulation disguised as equanimity. The defense looks like peace; read operationally, it can function as an avoidance loop.
 
-Your type is not who you are. It is the default defense your nervous system runs when self-consciousness drops offline. That distinction converts identification into inquiry.
+Your type is not who you are. In this method it names the default defense you run when self-consciousness drops offline. That distinction converts identification into inquiry.
 
 ## The Protocol — Weekly, Five Steps
 

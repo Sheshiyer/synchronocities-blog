@@ -51,7 +51,7 @@ const mercuryProtocol = {
 };
 ```
 
-The trickster archetype isn't random chaos. It's systematic fuzzing — testing the boundaries of your consciousness runtime to find where the fragile assumptions live. Every tradition that has a trickster god is essentially documenting their debugging methodology.
+The trickster archetype isn't random chaos. It's systematic fuzzing — testing the boundaries of your consciousness runtime to find where the fragile assumptions live. Every tradition that has a trickster god can be read, by analogy, as documenting a debugging methodology.
 
 ### 3. The Bali Padyami Protocol
 
@@ -68,7 +68,7 @@ if (familyDrama == HIGH) {
 
 In the Bali Padyami — the Indian observance of King Bali's annual return on the first tithi after Deepavali — you don't just acknowledge the ancestral processes running in your system — you actively feed them. This is the ancient equivalent of proper memory management: instead of trying to kill background processes you don't understand, you allocate resources to them intentionally.
 
-The ancestors aren't ghosts. They're legacy dependencies your consciousness still imports at boot time. Every unresolved emotional pattern from your lineage is a dependency that loads silently and runs in the background, consuming resources you don't know you're spending.
+The ancestors, in this analogy, are legacy dependencies your consciousness still imports at boot time — which is not a claim about what ancestors are. Every unresolved emotional pattern from your lineage is a dependency that loads silently and runs in the background, consuming resources you don't know you're spending.
 
 ### 4. The Ego Oscillation Pattern
 
@@ -85,7 +85,7 @@ while (alive) {
 
 The oldest bug in consciousness is the ego oscillation loop — swinging between inflation and deflation, grandiosity and worthlessness. Every ancient tradition identified this pattern and built protocols to interrupt it.
 
-The Buddhist Middle Way, the Greek Golden Mean, the Taoist Wu Wei — these aren't philosophical preferences. They're different implementations of the same interrupt handler: catch the oscillation before it completes its cycle.
+The Buddhist Middle Way, the Greek Golden Mean, the Taoist Wu Wei — different traditions, different aims, each readable as an interrupt handler for the oscillation: catch the swing before it completes its cycle. The resemblance is ours to notice; the traditions are not implementations of one another.
 
 ## Implementation Protocol
 
@@ -98,7 +98,7 @@ The Buddhist Middle Way, the Greek Golden Mean, the Taoist Wu Wei — these aren
 ## Implementation Notes
 
 - **Technical Insight:** Ancient debugging protocols mirror modern exception handling
-- **Spiritual Connection:** Pain as an admin password to consciousness
+- **Spiritual Connection:** Pain, in this analogy, as an admin password to consciousness — a prompt to read the logs, not a recommendation to seek pain
 - **Pattern Recognition:** Historical debug methods persist in modern practices
 
 The next time your life blue-screens, remember: the ancients didn't see crashes as failures. They saw them as the system's way of granting you temporary root access. The question is whether you'll use that access to patch the real bugs, or just reboot the same broken process.

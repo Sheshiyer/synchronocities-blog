@@ -38,7 +38,7 @@ Insight without intervention is a temporary emotional event. It feels like progr
 
 Recognition without intervention is sophisticated paralysis. You have upgraded from unconscious repetition to conscious repetition — which is an improvement in exactly one dimension and zero functional outcomes.
 
-The body does not care how articulate your self-analysis is. It runs the pattern anyway. The nervous system operates at signal speed — approximately 80 milliseconds. Your insight operates at story speed — approximately 800 milliseconds. By the time your understanding of the pattern has loaded, the pattern has already executed its full sequence.
+The body does not care how articulate your self-analysis is. It runs the pattern anyway. The nervous system generally operates faster than insight: signal precedes story. (The 80/800-millisecond figures in this series are illustrative.) By the time your understanding of the pattern has loaded, the pattern has often already executed its sequence.
 
 This is not a willpower problem. It is an architecture problem. You are intervening at the wrong layer of the stack.
 
@@ -64,9 +64,9 @@ This is body work, not mind work.
 
 Where does the pattern announce itself before you are inside it? A stomach drop. A jaw clench. A thought tempo shift — suddenly thinking faster or slower than the situation warrants. A relational cue — noticing you have already started composing your defense before the other person finishes speaking.
 
-The signal fires at roughly 80 milliseconds. The story that explains the signal takes 800 milliseconds. If you are catching it at story, you are 720 milliseconds late.
+Signal precedes story. If you are catching it at story, you are late to the cascade.
 
-This is where the body becomes the primary instrument. Not as metaphor. As literal diagnostic technology. The soma reads the field before the narrative constructs its explanation. The body knows before the story arrives.
+This is where the body becomes the primary instrument. As diagnostic instrument in this protocol's terms: the soma registers before the narrative constructs its explanation. The body knows before the story arrives.
 
 ### Day 3 — Define One Micro-Interruption
 
@@ -74,7 +74,7 @@ Small enough to repeat every day for a week. Not a life change. Not a revelation
 
 Stand up. Change rooms. Put your hand on your sternum. Take one breath where the exhale is twice the inhale. Say one sentence out loud that is not the default script. Place both feet flat on the floor and press down.
 
-The intervention needs to be body-first, because the pattern lives in the body. A new thought inserted into an old somatic groove just gets metabolized by the groove. The groove wins. It always wins against cognition alone.
+The intervention needs to be body-first, because the pattern lives in the body. A new thought inserted into an old somatic groove just gets metabolized by the groove. The groove usually wins against cognition alone.
 
 The micro-interruption is not designed to stop the pattern. It is designed to insert a gap — a checkpoint between signal and automatic response. That gap is where authorship lives. Even a half-second gap changes the architecture.
 
@@ -116,7 +116,7 @@ When all three are working — when you can observe, act on the observation, and
 
 ## The Lived Result
 
-Nobody reports a breakthrough. They report something quieter.
+People rarely report a breakthrough. They report something quieter.
 
 "I caught it earlier this time."
 

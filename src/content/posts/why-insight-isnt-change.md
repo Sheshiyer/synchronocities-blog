@@ -86,7 +86,7 @@ You try to change everything at once. You generate intense interventions, dramat
 
 ## Scaling: From the Single Loop to the Recurrent Pattern
 
-The same architecture operates at four levels. Not because it is poetic, but because it is recursive.
+A similar shape can be read at four levels. That is an analogy across scales, useful where it generates a checkable expectation and misleading where the levels differ.
 
 ### Personal
 
@@ -102,7 +102,7 @@ Institutions run on this same logic. A company can hire consultants, conduct ret
 
 ### Cosmic
 
-At the largest scale, civilizations inherit runtime. The inherited code of a culture is not its stated values but its stress responses—what it does when resources contract, when threat rises, when the future becomes uncertain. Insight at this scale is philosophy. Change at this scale is alteration in what executes under pressure.
+At the largest scale, one can speak analogically of civilizations inheriting runtime: not stated values but stress responses under contraction, threat or uncertainty. The analogy has limits — cultures are not nervous systems — but it asks a usable question about what executes under pressure.
 
 ---
 
@@ -130,7 +130,7 @@ If you want change that survives contact with real life, you need a method, not 
 
 4. **Track evidence for 7 days.** What happened, what shifted, what did not. Data over story.
 
-5. **Review trend, not daily drama.** You are looking for movement in execution probability, not emotional perfection.
+5. **Review trend, not daily drama.** You are looking for movement in how often the loop executes, not emotional perfection.
 
 This is less dramatic than the theater of sudden transformation.
 

@@ -36,7 +36,7 @@ New habits. New vocabulary. Same defensive subroutines running underneath.
 
 ## The 4-Layer Map
 
-Four layers of self-architecture:
+Four layers of self-architecture, in house-model terms:
 
 - **Surface habits = UI** (La on autopilot)
 - **Beliefs = application logic** (La crystallized into narrative)
@@ -76,7 +76,7 @@ What defense fires first under load?
 What does it protect?
 What does it cost at runtime?
 
-Your type = the stress response your nervous system defaults to when Kha stops watching.
+Read operationally, "type" here names the stress response you default to when Kha stops watching — a diagnostic shorthand, not an identity or a measured nervous-system category.
 
 ## The Protocol
 

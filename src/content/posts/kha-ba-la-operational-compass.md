@@ -32,7 +32,7 @@ One structural problem keeps surfacing across Vedantic, Egyptian, and Western es
 
 Kha-Ba-La is not new metaphysics. It is a recombination of existing structural vocabulary into something that actually diagnoses where you are stuck, without requiring you to believe anything.
 
-The naming deliberately echoes Egyptian cosmology (Ka/Ba) and Kabbalah phonetically. That is structural resonance, not appropriation. The operational logic stands on its own.
+The naming deliberately echoes Egyptian cosmology (Ka/Ba) and Kabbalah phonetically. That echo is resonance, not lineage: this triad is a modern recombination, not a traditional teaching, and the operational logic has to stand on its own.
 
 ## The Three Forces
 
@@ -52,7 +52,7 @@ Ba is embodiment. The entire somatic apparatus through which knowing becomes doi
 
 The diagnostic question Ba asks: **"Can I act accordingly?"**
 
-Ba encompasses the physical body — the literal tissue — and the energetic body — breath, charge, nervous system tone. Ba is the instrument. If the instrument is offline — dissociated, numb, chronically braced — it does not matter how clear your Kha-function is. You will see perfectly and do nothing.
+Ba encompasses the physical body — the literal tissue — and, in this model's language, the felt energetic body: breath, charge, nervous system tone. Ba is the instrument. If the instrument is offline — dissociated, numb, chronically braced — it does not matter how clear your Kha-function is. You will see perfectly and do nothing.
 
 This is the pattern behind every person who can articulate their dysfunction with surgical precision and still repeat it next Tuesday.
 
@@ -88,13 +88,15 @@ Most people cycle between these three failure modes. The rare functional state i
 
 When you watch Kha-Ba-La operate in real time, it maps to a temporal sequence:
 
-**Signal** (~80ms) — Raw somatic input. Sensation, charge, pre-verbal body telemetry. This is Ba transmitting.
+**Signal** — Raw somatic input. Sensation, charge, pre-verbal body telemetry. This is Ba transmitting.
 
-**State** (~300ms) — Nervous system configuration. Fight, freeze, flow. The grooved response pattern activating. This is La — inertia made electrical.
+**State** — Nervous system configuration. Fight, freeze, flow. The grooved response pattern activating. This is La — inertia in operation.
 
-**Story** (~800ms) — Post-hoc narrative constructed to explain Signal and State. This is Kha constructing meaning after the fact.
+**Story** — Post-hoc narrative constructed to explain Signal and State. This is where Kha is often found constructing meaning after the fact; Kha as witness is not reducible to story.
 
-The intervention resolution matters. Debug at Story and you are patching the UI. Debug at Signal and you have kernel-level access. Most introspective frameworks — including most therapy modalities — operate exclusively at Story. They rewrite the narrative without touching the somatic configuration that generated it.
+(The ~80/300/800ms figures used elsewhere in this series are illustrative ordering, not measured constants.)
+
+The intervention resolution matters. Debug at Story and you are patching the UI. Debug at Signal and you have kernel-level access. Many introspective frameworks operate mainly at Story. They rewrite the narrative without touching the somatic configuration that generated it.
 
 ## The Compass Architecture
 

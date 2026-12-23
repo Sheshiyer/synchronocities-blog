@@ -30,11 +30,11 @@ Every server returns a status code. Every human does too. The difference is that
 
 When your browser hits a URL, the response comes back clean: 200 OK, 404 Not Found, 500 Internal Server Error. No ambiguity. No performance. The server states its condition with mechanical precision. But when someone asks how you are doing, the response is almost always a fabricated 200 OK — even when the internal state is running a 503 Service Unavailable.
 
-This is not a metaphor. This is architecture.
+That is the analogy this guide runs on — a mapping, offered because it makes honest self-report easier to practise.
 
 ## The 1xx Informational Range: Processing States
 
-**100 Continue** — You have received the initial request. The body is still loading. This is meditation before the thought completes. This is the breath between stimulus and response that Viktor Frankl identified as the seat of freedom. Most people skip this status code entirely, jumping from request to reaction without ever entering the processing state.
+**100 Continue** — You have received the initial request. The body is still loading. This is meditation before the thought completes. This is the breath between stimulus and response — the pause popularly attributed to Viktor Frankl as the seat of freedom. Most people skip this status code entirely, jumping from request to reaction without ever entering the processing state.
 
 **101 Switching Protocols** — The moment of genuine perspective shift. Not the intellectual understanding that you should see things differently, but the actual protocol change at the transport layer. In consciousness terms, this is what the Vedantic tradition calls *viveka* — discrimination between the real and the unreal. The connection upgrades from HTTP to WebSocket. From reactive to receptive. From half-duplex to full-duplex awareness.
 

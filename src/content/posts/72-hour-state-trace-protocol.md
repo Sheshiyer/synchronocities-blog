@@ -42,7 +42,7 @@ Three data points per entry:
 
 ## Why 72 Hours
 
-72 hours is the minimum sample to see a pattern through noise.
+72 hours is a practical minimum sample in this protocol — long enough, in use, to see a pattern through noise. It is a design choice, not a measured threshold.
 
 One day catches mood. Two days catches reaction. Three days catches the *recursive loop* — the point where Tuesday's unresolved signal becomes Wednesday's state, which becomes Thursday's story about "who I am."
 
@@ -71,7 +71,7 @@ That last one is the diagnostic gold: when narrative shifts but somatic signal h
 
 What you'll typically find:
 
-- 2-3 trigger categories produce 80% of state shifts
+- A few trigger categories often produce most state shifts
 - One body region carries the majority of signal (gut, chest, throat, jaw)
 - Your "decisions" cluster in one state — most people make moves from activation, not coherence
 

@@ -1,5 +1,5 @@
 ---
-title: "Your Reality Is a Smart Contract"
+title: "Your Reality, Read as a Smart Contract"
 date: 2025-05-05T00:00:00.000Z
 card: "VIII"
 suit: swords
@@ -8,7 +8,7 @@ kosha: vijnanamaya
 identity: The Witness
 revolution: 1
 draft: false
-excerpt: A smart contract is code that executes deterministically when its conditions are met. A mantra is sound that executes deterministically when its conditions are met. The architecture is the same. The runtime is different.
+excerpt: A smart contract is code that executes when its conditions are met. A mantra, read by analogy, is sound whose effect depends on its conditions — breath, placement, attention. The parallel is instructive; the runtimes, and their limits, differ.
 featured_image: /cards/sync-smart-contract.webp
 tags:
   - smart-contracts
@@ -33,13 +33,13 @@ hero:
   subtitle: Your perception of reality is not a passive reception. It is the return value of a contract that has been executing since before you were born.
   variant: image
 prompts:
-  card_image: "Justice (VIII) rendered as a smart contract auditor. The figure wears judicial robes woven from Sanskrit palm-leaf manuscripts. The scales hold binary on one side, Devanāgarī syllables on the other. The sword is a stylus writing on a scroll of light. Background shows a blockchain ledger as a glowing lattice. Indigo and parchment gold."
-  hero_image: "A glowing Ethereum-style contract ABI rendered as a palm-leaf manuscript, Sanskrit phonemes replacing Solidity function signatures. The four-layer speech stack (para-pashyanti-madhyama-vaikhari) shown as a vertical compiler pipeline. Dark sepia tones with teal accent light, 16:9."
+  card_image: "Justice (VIII) seated between two worlds held in comparison: on one side a glowing blockchain ledger lattice, on the other Sanskrit palm-leaf manuscripts. Her scales weigh binary code against Devanāgarī syllables, a dashed line of analogy drawn between the pans rather than merging them. The sword rests as a stylus above an open scroll. Indigo and parchment gold."
+  hero_image: "Side-by-side panels in dialogue: left, a palm-leaf manuscript of Sanskrit phonemes; right, a glowing Ethereum-style contract ABI. Dashed correspondence lines connect comparable elements across the gap, with the four-layer speech stack (para-pashyanti-madhyama-vaikhari) drawn beside, not as, a vertical compiler pipeline. Dark sepia tones with teal accent light, 16:9."
 ---
 
-A smart contract is code that executes deterministically when its conditions are met. A mantra operates on the same principle — sound that compiles to action when the parameters are correct. The architecture is identical. The runtime is different.
+A smart contract is code that executes deterministically when its conditions are met. A mantra can be read by analogy — sound whose effect depends on parameters being correct. The parallel is useful precisely where it also breaks: a contract executes the same way for anyone, a mantra does not. The runtime is different, and so is the kind of determinism on offer.
 
-The Śatapatha Brāhmaṇa states that the world was spoken into structure before it was built into matter. The Gospel of John opens with the same claim: *In the beginning was the Word*. Both texts describe a compilation event — language executing as construction, not commentary. The Vedic goddess Vāk is not a metaphor for communication. She is the pre-runtime environment. The substrate. The field in which all subsequent contracts deploy.
+The Śatapatha Brāhmaṇa states that the world was spoken into structure before it was built into matter. The Gospel of John opens with the same claim: *In the beginning was the Word*. Both texts can be read, in house terms, as describing a compilation event — language as construction, not only commentary. Vāk, in this reading, names the pre-runtime environment: the substrate, the field in which all subsequent contracts deploy. That is our analogy for her, not a translation of the texts.
 
 The observer function — the witness that precedes authorship — is not an add-on. Without it, the contract deploys to no ledger. Without the ledger, execution leaves no trace.
 
@@ -51,7 +51,7 @@ The trigger condition defines when execution begins. For a smart contract, it is
 
 Then there is the fallback function — the routine that executes when the contract receives input it does not recognize. In Solidity, this is where funds get trapped or stolen. In the human runtime, this is where uninitiated recitation produces noise instead of coherence. The Bhagavad Gītā describes the mind as restless, unsteady, difficult to guard. This is poor error handling at the pranamaya layer. The input arrives, but the compiler throws an exception. The catch block is missing.
 
-Gas, in Ethereum, is the cost of computation measured in ether. Tapas, in the Vedic runtime, is the cost of attention measured in glucose, cortisol modulation, and sustained prefrontal engagement. Both prevent spam. Both enforce scarcity. Both make execution expensive enough that only intentional contracts survive.
+Gas, in Ethereum, is the cost of computation measured in ether. Tapas, in the Vedic runtime, is the cost of attention — felt in the body, and plausibly tracked in glucose, cortisol modulation, and sustained prefrontal engagement, though no one has metered it the way Ethereum meters gas. Both prevent spam. Both enforce scarcity. Both make execution expensive enough that only intentional contracts survive.
 
 ## The Compiler Stack
 
@@ -65,7 +65,7 @@ The Ṛg Veda maps speech across four layers. Read from source to output, they f
 
 **Vaikhari** is the audible output — the compiled binary, the sound that exits the body and enters the air. Once compiled, it cannot be uncompiled. The phoneme has left the speaker. The transaction is on-chain.
 
-The vocal apparatus — tongue, palate, larynx, breath — is the compiler engine. Misconfigure any component and the mantra compiles to noise. The Indian Bali Padyami observance returns each year on Kartika Shukla Pratipada — a cron job written into the lunisolar code. The priests recite at specific frequencies because the runtime requires it. The timing is not ceremonial decoration. It is dependency management.
+The vocal apparatus — tongue, palate, larynx, breath — is the compiler engine. Misconfigure any component and the mantra compiles to noise. The Indian Bali Padyami observance returns each year on Kartika Shukla Pratipada — a cron job written into the lunisolar code. The priests recite at the appointed time because the observance requires it. Read by analogy, the timing is not ceremonial decoration; it is dependency management.
 
 Friction is the force that makes execution real — the resistance of the substrate, the inertia of matter, the cost of doing business with the physical. Remove the observer and the body becomes mere mechanism. Remove the body and the observer has no ledger. Remove the resistance and neither has form. The triad co-arises, or nothing arises at all.
 
@@ -85,7 +85,7 @@ Reading a contract you did not write requires examining the kosha stack. The ann
 
 Reverse-engineering begins with the trigger condition. What exact input produces the unwanted output? Arjuna on the battlefield of Kurukṣetra experiences this in real time. Krishna's voice is not merely advice. It is a specific input that recompiles Arjuna's entire operating system at the madhyama layer, changing how his nervous system processes duty, death, and identity. The conversation is a deployment transaction.
 
-The Lorenz attractor teaches us that small differences in initial conditions produce radically divergent orbits. This is the mathematics of contract debugging. Change the breath pattern by two seconds. Shift the tongue placement by three millimeters. The mantra compiles differently. The return value shifts. The ledger mutates along a new trajectory.
+Sensitive dependence — the lesson popularly drawn from the Lorenz attractor — is a useful analogy for contract debugging, not its mathematics. Change the breath pattern. Shift the tongue placement. The mantra feels different in the mouth and lands differently in attention. The return value shifts. The ledger mutates along a new trajectory.
 
 Ayurveda provides the debugging framework. It does not ask what is wrong with you. It asks what is active, at which layer, and what input would produce a different execution trace.
 

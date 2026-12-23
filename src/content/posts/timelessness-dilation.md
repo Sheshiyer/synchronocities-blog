@@ -14,7 +14,6 @@ tags:
   - gene-key-5
   - gene-key-23
   - breath-protocol
-  - time-dilation
   - rahu
   - mercury
   - cluster:lorenz-kundli
@@ -52,11 +51,11 @@ But the digits were gone.
 
 The screen had everything else — notifications, icons, the static order of a device — but **time itself was missing**.
 
-For a moment, I stared into absence. No clock. No digits. No measure. It was as though Rahu had swallowed the hour, and Mercury's usual precision had slipped into silence.
+For a moment, I stared into absence. No clock. No digits. No measure. It was as though Rahu had swallowed the hour — the image that came — and Mercury's usual precision had slipped into silence.
 
 ## The Dilation
 
-The **dilation cracked open**. I felt Gene Key 5 breathing through me: impatience falling away, patience widening, then **timelessness itself dissolving the scaffold**. Time was not gone; it was irrelevant. A cycle outside the clock had pulled me in.
+The **dilation cracked open**. What Gene Key 5 names — impatience falling away, patience widening — was how it felt from inside, then **timelessness itself dissolving the scaffold**. Time was not gone; it was irrelevant. A cycle outside the clock had pulled me in.
 
 I sat with it, pipe in hand, lungs slow, gaze soft. The sense was not panic but release. The weight of schedules, minutes, even my own restless Moon dissolved. Only presence. A stretch of infinity in a hotel room, carried by smoke, breath, and the absence of numbers.
 

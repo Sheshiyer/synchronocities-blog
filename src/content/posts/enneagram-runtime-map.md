@@ -35,7 +35,7 @@ Three layers form the runtime map of any Enneagram type:
 
 **Trigger** — the class of input that activates the type's defense. Not a specific event. A category. Perceived incompetence (Type 1). Perceived abandonment (Type 6). Perceived insignificance (Type 3). The category is what the nervous system's surveillance system is tuned to detect. It scans for this class of threat continuously, below conscious awareness, and fires when the threshold is crossed.
 
-**Defense** — the automatic behavioral sequence. Already complete before the observer registers what happened. The defense runs at approximately 300 milliseconds — state speed, not story speed. By the time you are aware of what you did, you have already done it. The defense is not chosen. It is executed.
+**Defense** — the automatic behavioral sequence. Already complete before the observer registers what happened. The defense often begins before conscious narration catches up — state speed, not story speed. (Any single millisecond figure would be false precision; reaction and appraisal times vary by person, stimulus, and measure.) By the time you are aware of what you did, you have already done it. The defense is not chosen. It is executed.
 
 **Cost** — what the defense costs you downstream. Not the immediate emotional experience — the structural consequence. Relationship damage. Capacity reduction. Range limitation. The cost accumulates quietly, below the threshold of narrative satisfaction, and presents its invoice in domains you did not connect to the original defense.
 
@@ -61,7 +61,7 @@ The body felt the trigger. Inertia ran the defense. The observer sees the cost. 
 
 **Trigger:** Perceived vulnerability. Loss of control. Being managed, directed, or contained by another. The signal reads as: someone is limiting your autonomy, and the limitation was not negotiated.
 
-**Defense:** Assertion. Expanded presence. Preemptive confrontation. The nervous system floods adrenaline, the body occupies more space, the voice gains volume, the posture opens into what reads as confidence but is actually territorial display. The defense hits so fast it feels like courage. It is not courage. It is a pre-emptive strike against vulnerability.
+**Defense:** Assertion. Expanded presence. Preemptive confrontation. The body mobilises — in this series' analogy, the adrenaline register — occupies more space, the voice gains volume, the posture opens into what reads as confidence but is actually territorial display. The defense hits so fast it feels like courage. It is not courage. It is a pre-emptive strike against vulnerability.
 
 **Cost:** Trust erosion. Inability to receive. Exhaustion from maintaining the perimeter. The Type 8 builds enough sovereignty to command a room and too much armor to be known inside one. Inertia runs the siege engine continuously. The bill comes due in intimacy — the one domain where sovereignty purchased by dominance is not legal tender.
 
@@ -79,7 +79,7 @@ The diagnostic runs in three steps:
 
 **Step 1:** What class of trigger produces disproportionate reaction? Not the specific events that upset you — the category. The common denominator across five or ten instances of disproportionate activation. What is your nervous system's surveillance system tuned to detect?
 
-**Step 2:** What is the behavioral sequence that fires before you choose? Not what you do after deliberation — what happens in the first 300 milliseconds. The behavior that is already underway before the observer comes online. Watch for the verb, not the narrative: withdrew, confronted, performed, appeased, corrected, scattered, numbed, controlled, accommodated.
+**Step 2:** What is the behavioral sequence that fires before you choose? Not what you do after deliberation — what happens in the first moments, before deliberation. The behavior that is already underway before the observer comes online. Watch for the verb, not the narrative: withdrew, confronted, performed, appeased, corrected, scattered, numbed, controlled, accommodated.
 
 **Step 3:** What has that defense cost you — in relationships, in range, in capacity? Do not answer from memory. Answer from the body. Where do you feel the cost? That contraction, that absence, that narrowing — that is where inertia keeps the books.
 

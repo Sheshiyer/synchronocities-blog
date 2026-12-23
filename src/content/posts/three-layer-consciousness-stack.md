@@ -3,7 +3,7 @@ title: The Three-Layer Consciousness Stack
 date: 2025-08-10T00:00:00.000Z
 revolution: 1
 draft: false
-excerpt: Most people debug at the story layer. The real bug is usually in state. And the real fix is always in signal. Three layers — not metaphor, architecture.
+excerpt: Most people debug at the story layer. The real bug is usually in state. And the real fix is usually in signal. Three layers — a house model for reading experience in order.
 featured_image: /cards/sync-signal-state-story.webp
 tags:
   - consciousness
@@ -34,7 +34,7 @@ And the real fix is always in signal.
 
 ## The Stack
 
-Three layers. Not metaphor — architecture:
+Three layers, in house-model terms:
 
 **Signal** — the raw input before interpretation. Sensation, charge, somatic data. Pre-verbal. Pre-narrative. The body's own telemetry.
 
@@ -46,9 +46,9 @@ Three layers. Not metaphor — architecture:
 
 This stack is Kha-Ba-La in diagnostic mode:
 
-Signal = Ba. The body transmitting.
-State = La. The grooved response pattern. Inertia made electrical.
-Story = Kha. The observer constructing meaning.
+Signal ≈ Ba. The body transmitting.
+State ≈ La. The grooved response pattern; inertia in operation.
+Story is where Kha, the observer, is most often found constructing meaning — though Kha as witness is not reducible to story.
 
 Everyone starts therapy at Story. The Anatomist starts at Signal.
 
@@ -58,13 +58,13 @@ Story-layer debugging looks like this: "I react because my father was emotionall
 
 Correct narrative. Zero operational value.
 
-Because the reaction fires at Signal speed — 80 milliseconds — and the story arrives at Story speed — 800 milliseconds. By the time you've narrated the origin, the defense has already completed its full sequence.
+Because the reaction typically fires faster than the story about it arrives. The 80/800-millisecond figures used in this series are illustrative orders of magnitude, not measured constants. By the time you've narrated the origin, the defense has often already completed its sequence.
 
 ## State As Bottleneck
 
 State is the invisible layer. It determines which signals you even register and which stories become available.
 
-In high cortisol state, only threat-signals pass the filter. In parasympathetic coherence, the same signal reads as information, not danger.
+In a high-arousal state, threat-signals are more likely to pass the filter. In a settled state, the same signal can read as information, not danger.
 
 You don't have a perception problem. You have a state problem that determines your perception.
 

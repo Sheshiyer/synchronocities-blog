@@ -43,17 +43,17 @@ That is not insight. That is the defense mechanism using the language of self-kn
 
 Each Enneagram type is a defensive architecture — a specific configuration of observer, body, and inertia optimized for a specific class of threat:
 
-**Type 5:** The observer over-invests. Observes everything. Inhabits nothing. The withdrawal is the defense. The nervous system runs cortisol-mediated awareness intensification — what feels like thinking is actually a siege protocol. You are not in your head. Your body has retreated into the citadel and pulled up the drawbridge.
+**Type 5:** The observer over-invests. Observes everything. Inhabits nothing. The withdrawal is the defense. The nervous system braces — what feels like thinking is actually a siege protocol, the state this series pictures with cortisol. You are not in your head. Your body has retreated into the citadel and pulled up the drawbridge.
 
-**Type 8:** The body over-invests. Acts on everything. Examines nothing. The aggression is the defense. Adrenaline-driven movement deployed where precision was needed. Not courage — a somatic bypass of inquiry. Force filling the space that field-reading should occupy.
+**Type 8:** The body over-invests. Acts on everything. Examines nothing. The aggression is the defense. Mobilised movement deployed where precision was needed — pictured here with adrenaline. Not courage — a somatic bypass of inquiry. Force filling the space that field-reading should occupy.
 
-**Type 9:** Inertia over-invests. Numbs everything. Disrupts nothing. The inertia is the defense. Serotonin regulation maintaining artificial equilibrium at the cost of coherence with your own friction. Peace purchased by trading away awareness of what actually needs to change.
+**Type 9:** Inertia over-invests. Numbs everything. Disrupts nothing. The inertia is the defense. Equilibrium maintained at the cost of coherence with your own friction — the state this series pictures with serotonin. Peace purchased by trading away awareness of what actually needs to change.
 
 Not personality. Defense posture under pressure. The distinction is everything.
 
 ## The Endocrine Layer
 
-Each type runs a dominant hormonal loop — the body's chemical signature of defense in action:
+In the house model explored in this series, each type is *paired with* a hormonal loop as an analogy for its defense in action. That pairing is a proposed symbolic correspondence, not an established finding that a type has one dominant hormone:
 
 The Investigator's cortisol. Awareness intensification. Tragedy as the dominant lens — everything observed, nothing inhabited. The body contracts, the perimeter expands, the world becomes data to be analyzed from a safe distance.
 
@@ -61,7 +61,7 @@ The Challenger's adrenaline. Movement activation. The body mobilizes, the field 
 
 The Peacemaker's serotonin. Geometric regulation. Cosmic calm that costs you contact with your own edges. The system stays smooth by refusing to register disruption. The price is paid in unlived friction.
 
-These are not metaphors. They are the body's chemical execution of the defense script. Your type is the hormone your nervous system defaults to under load.
+Treat those pairings as labelled analogy with limits. Stress chemistry is real, and cortisol, adrenaline, and serotonin do real work; what is not established is that an Enneagram type *is* one hormone, or that the hormone explains the type. The analogy earns its keep only where it helps you notice the defense in the body — contraction, mobilisation, numbing — and it should be dropped where it starts sounding like a diagnosis.
 
 ## Identity Versus Diagnostic
 
@@ -81,7 +81,7 @@ The first closes inquiry. The second opens it. One sentence can be a prison or a
 
 Every type has an integration direction — the arrow that points toward capacity, not comfort.
 
-Type 5 integrates toward 8: from observation to embodied action. The observer learns to inhabit the body, not just watch from it. The cortisol-mediated withdrawal gives way to adrenaline-informed engagement. Not replacing one defense with another — expanding the range.
+Type 5 integrates toward 8: from observation to embodied action. The observer learns to inhabit the body, not just watch from it. The withdrawal the model associates with cortisol gives way to embodied engagement — the direction the model pictures with adrenaline. Not replacing one defense with another — expanding the range.
 
 Type 4 integrates toward 1: from uniqueness to structured commitment. The emotional depth learns discipline. The identity built on specialness encounters the ordinary rigor of showing up and doing the work regardless of whether it feels meaningful today.
 
@@ -101,7 +101,7 @@ Observation opens the inquiry: "My Type 5 defense just fired. What was the trigg
 
 Run that diagnostic for seven days. Track how often you use type as identity versus type as instrument. The ratio will tell you whether the Enneagram is working for your awareness or for your inertia.
 
-Your type is real. It runs real chemistry. It produces real behavior.
+Your type pattern is real as a pattern. It runs in a real body, with real chemistry, and it produces real behavior — which is not the same as the pattern being reducible to one chemical.
 
 It is not who you are. It is what you do when you are not paying attention.
 

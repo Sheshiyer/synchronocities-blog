@@ -1,13 +1,14 @@
 ---
 title: Lorenz-Kundli System Index
 date: 2026-02-08T00:00:00.000Z
-excerpt: A navigational index for the Lorenz-Kundli research program — mapping the complete topology of parallel studies between chaos mathematics, Vedic astronomical systems, and consciousness pattern recognition.
+excerpt: 'A living map of the Lorenz-Kundli studies: six labelled analogies between chaos mathematics and Jyotish, what each one can actually do, where each one stops, and one honest dead end.'
 featured_image: /cards/sync-system-index.webp
 tags:
   - lorenz-kundli
   - system
   - index
   - overview
+  - labelled-analogy
   - cluster:lorenz-kundli
 draft: false
 revolution: 1
@@ -27,7 +28,7 @@ related_posts:
   - pattern-cross-reference-system
 hero:
   eyebrow: System Index
-  subtitle: A reference-first map of the full Lorenz-Kundli research program.
+  subtitle: A reference-first map of the Lorenz-Kundli studies — analogies, limits, and dead ends included.
   variant: image
 experience:
   theme: codex
@@ -45,89 +46,81 @@ llm:
 
 # Lorenz-Kundli System Index
 
-This is the index. Not the content, but the map of the content — the `ls -la` of a research program that connects chaos theory to Vedic astrology through six parallel studies, each demonstrating that mathematical structures discovered in the twentieth century were operational in Vedic astronomical systems for millennia.
+This is the index — the `ls -la` of studies that set chaos theory beside Vedic astrology and ask what the juxtaposition teaches. It declares its genre here: a reference map, not a practice. The practice lives in the studies it points to, and in the reader testing an analogy against a chart, a week, a life.
+
+One rule governs everything below: these are **labelled analogies**, not identities or findings. Twentieth-century mathematics was not "operational in Vedic systems for millennia." An analogy earns its place only by passing the consequence test — structuring a distinction, generating a checkable expectation, sharpening a question. Where it does none of those, this index says so, in the present tense, and keeps the entry: a map that hides its dead ends is not a map.
 
 ## Core Documentation
 
 ### Primary Analysis
 
-The Lorenz-Kundli Pattern Analysis is the foundational document. It establishes the three core parallels: phase space mapping (both systems track dynamic evolution through geometric space), scale invariance (both maintain pattern coherence across magnification levels), and consciousness interface points (both provide geometric representations of awareness states that change over time).
+The Lorenz-Kundli Pattern Analysis is the entry document. It sets out three proposed parallels, and the index now grades each one plainly.
 
-The analysis framework operates at the intersection of three domains: mathematical-spiritual integration, where the mathematics is not metaphorical but structurally precise; dynamic system evolution, where both Lorenz equations and Dasha periods describe trajectories through state space; and field coherence research, where the stability of strange attractors parallels the stability of astrological chart structures.
+*Phase space* is a narrow, real analogy: a Lorenz system traces a trajectory; a chart is a snapshot whose emphasis dasha periods move over time. Drawing the second *as if* it were the first helps a reader see movement as a path, not a list. It does not make the chart a dynamical system — no differential equation, no measured state, no attractor in the mathematical sense.
+
+*Scale invariance* is unestablished for charts. Divisional charts rescale the same birth data at finer grain, and noticing rhymes across scales is a traditional interpretive move; calling it fractal self-similarity borrows precision the practice has not earned. The observation stays, the identity goes.
+
+*Consciousness interface points* is a metaphor for moments when a reading lands. As metaphor, honest; as geometry, nothing — and it is no longer dressed as geometry.
 
 ### Technical Implementation
 
-The implementation framework translates the pattern parallels into working protocols. If the Lorenz system and the Kundli system are structurally isomorphic, then techniques developed for analyzing one should apply to the other. Sensitivity analysis methods from chaos theory can be applied to chart interpretation. Divisional chart techniques from Jyotish can be applied to attractor analysis.
-
-The implementation is bidirectional: each system provides analytical tools that the other lacks.
+The implementation essays borrow tools across the analogy, labelled as borrowing. Sensitivity thinking — *which small change in input would most change the reading?* — is a useful discipline: birth-time uncertainty, ayanamsa, and house system all move results, and saying which moves matter is rigour. Divisional-chart thinking returns a habit of nested scales. What implementation cannot do is transfer validity: a technique that works on Lorenz data does not thereby work on Kundli data.
 
 ## System Parallel Studies
 
-The research program comprises six parallel studies, each mapping a specific Vedic astronomical technique to a specific mathematical framework:
+Six studies, each mapping a Jyotish technique to a mathematical frame — as analogy, with its limit stated.
 
 ### Study 1: Vimshottari Dasha and Markov Chains
 
-The 120-year Vimshottari Dasha cycle assigns planetary rulership periods in a fixed sequence: Sun (6 years), Moon (10), Mars (7), Rahu (18), Jupiter (16), Saturn (19), Mercury (17), Ketu (7), Venus (20). The transition probabilities between planetary periods and sub-periods create a state-transition matrix that is analyzable using Markov chain mathematics.
+The Vimshottari cycle assigns periods in fixed sequence: Sun (6 years), Moon (10), Mars (7), Rahu (18), Jupiter (16), Saturn (19), Mercury (17), Ketu (7), Venus (20) — 120 years, sub-periods nested inside each. That arithmetic is exact and worth keeping exact.
 
-**Key finding:** The Dasha system's memoryless property — where the current period fully determines the activation pattern without reference to prior periods — is the defining characteristic of a Markov process.
-
-**Research status:** Active. Mathematical formalization complete. Empirical validation in progress.
+**Standing:** the state-transition diagram is a good bookkeeping analogy and clarifies nesting. But the sequence is deterministic, not stochastic — transition "probabilities" are degenerate (0 or 1) absent an empirical source no one here has supplied — and interpretation is not memoryless: it leans on what came before, the natal chart, and elapsed time within a period. Use the diagram; do not claim the process.
 
 ### Study 2: Graha Friendship and Cellular Automata
 
-Planetary friendship rules in Vedic astrology define how each planet modifies its behavior based on its relationships with adjacent planets. Natural friendships, natural enmities, temporal friendships, and temporal enmities create a rule set that determines emergent chart patterns from local interaction rules.
+Planetary friendship — natural and temporal friendships and enmities — modifies how a graha is read by its relations to others. Local rules, global pattern: the cellular-automaton resemblance is easy to feel.
 
-**Key finding:** The friendship system operates identically to a one-dimensional cellular automaton: each cell's (planet's) next state is determined by its current state and the states of its neighbors, producing complex global patterns from simple local rules.
-
-**Research status:** Active. Rule-set mapping complete. Pattern emergence documentation in progress.
+**Standing:** analogy, partial. A cellular automaton has a defined neighbourhood, synchronous updating, and iteration; graha friendship has none of these. What the analogy prompts is a reading discipline: check the neighbours before pronouncing on the planet, and expect chart-level pattern to exceed any single placement. A hermeneutic gain, not a computation.
 
 ### Study 3: Ashtakavarga and Hypercube Geometry
 
-The Ashtakavarga system assigns benefic points (bindus) to each house from the perspective of each planet. Seven planets plus the Ascendant create an eight-dimensional scoring matrix — each house receives a score vector with eight components.
+Ashtakavarga scores each house with benefic points (bindus) contributed from the perspective of seven planets plus the Ascendant: eight contributors, so each house carries an eight-component profile before anyone totals it.
 
-**Key finding:** The Ashtakavarga bindu table maps naturally onto an eight-dimensional hypercube. Each vertex of the hypercube represents a unique combination of planetary contributions. Total Ashtakavarga scores correspond to projections of this hypercube onto lower-dimensional spaces.
+**Standing:** the eight-component profile is real and load-bearing. The hypercube is analogy, and lossy: its vertices are binary, bindu contributions are counts, so the mapping needs thresholding that throws information away. It earns its place through one warning: a total is a projection, and projections hide which contributors did the work. Read the profile, not just the sum.
 
-**Research status:** To be implemented. Geometric framework defined. Computational modeling pending.
+### Study 4: Nakshatra and Fibonacci Sequences — a Dead End
 
-### Study 4: Nakshatra and Fibonacci Sequences
+The 27 nakshatras divide the ecliptic equally: 27 × 13°20′ = 360°. That equality is fatal to this study: no Fibonacci spacing, no golden-ratio optimisation, and phyllotaxis has no bearing on an equal division of a circle.
 
-The 27 Nakshatras divide the ecliptic into 13 degrees 20 minutes each. Their mythological associations, ruling deities, and behavioral qualities follow a progression that exhibits Fibonacci-like structural properties.
-
-**Key finding:** The Nakshatra sequence appears to optimize information distribution across the lunar cycle in a manner consistent with golden ratio spacing — the same optimization principle found in phyllotaxis, seed head arrangements, and other biological information distribution systems.
-
-**Research status:** To be implemented. Preliminary pattern identification complete. Mathematical verification pending.
+**Standing:** dead end, kept deliberately. Its value is diagnostic: pattern-hunger dressing a round number in borrowed mathematics — the failure mode this programme must guard against. When a parallel feels this pleasing and checks this badly, this entry is the reminder to stop.
 
 ### Study 5: Shadbala and Tensor Fields
 
-Shadbala assesses planetary strength across six dimensions: positional (Sthana Bala), directional (Dig Bala), temporal (Kala Bala), motional (Cheshta Bala), natural (Naisargika Bala), and aspect (Drik Bala). The resulting six-component strength vector for each planet is a tensor quantity — it has both magnitude and direction in a six-dimensional strength space.
+Shadbala assesses strength across six components — positional (Sthana), directional (Dig), temporal (Kala), motional (Cheshta), natural (Naisargika), aspectual (Drik) — traditionally combined by weighted summation.
 
-**Key finding:** Planetary influence in Vedic astrology is not scalar but tensorial. Shadbala provides the framework for treating astrological influence as a directed multi-dimensional quantity, enabling rigorous mathematical analysis of how planetary strengths combine.
-
-**Research status:** To be implemented. Tensor framework defined. Multi-dimensional analysis pending.
+**Standing:** six-component profile, yes; tensor, no — a tensor is defined by its transformation law under coordinate change, and shadbala has none. What survives, as in Study 3, is enough: strength is multi-axis, and collapsing six axes into one number is a choice whose consequences the reader should see.
 
 ### Study 6: Bhava Aspects and Neural Networks
 
-Planetary aspects in Vedic astrology — where planets cast influence on specific houses according to type-dependent rules — create a weighted directed graph structurally identical to a neural network. Planets are nodes. Aspects are weighted edges. Chart interpretation is the emergent output of activation propagation through the network.
+Planetary aspects do form a weighted directed graph — planets and houses as nodes, aspects as directed, differently-weighted edges — and graph thinking genuinely helps trace paths of influence.
 
-**Key finding:** Standard neural network analysis techniques (activation propagation, backpropagation of interpretation error, weight optimization) can be applied to aspect analysis to formalize what experienced astrologers do intuitively.
-
-**Research status:** To be implemented. Network topology mapped. Computational implementation pending.
+**Standing:** graph, yes; neural network, no — no learned weights, activation functions, training data, or agreed error signal for "backpropagation" to run on. What survives is useful: draw the graph, follow the paths, ask which node the reading most depends on.
 
 ## Research Vectors
 
-Three primary research directions extend from the parallel studies:
+Three open directions, stated as questions because that is what they are:
 
-**Pattern Evolution Studies** — How do the parallel structures evolve over time? Do Lorenz attractor dynamics predict Dasha period transitions? Do Dasha periods illuminate attractor behavior?
+**Pattern Evolution** — Can trajectory-thinking improve how dasha sequences are read and taught, without claiming attractor dynamics predict transitions? They do not, on any evidence here.
 
-**Field Coherence Analysis** — When multiple charts interact (synastry, mundane astrology), do the resulting patterns exhibit the same coupling dynamics as coupled Lorenz oscillators?
+**Field Coherence** — When charts are read together, does coupled-system thinking generate checkable distinctions, or only grander vocabulary for the same judgements?
 
-**Implementation Protocols** — Can the mathematical tools developed for chaos analysis (Lyapunov exponents, fractal dimension calculation, attractor reconstruction) be meaningfully applied to Kundli data? Conversely, can Jyotish interpretive techniques improve intuition about chaotic system behavior?
+**Implementation** — Which borrowed tools survive contact: sensitivity analysis, graph drawing, profile-versus-total discipline? Lyapunov exponents and fractal dimension, with no underlying time series, are expected to fail, and the index says so in advance.
 
 ## Debug Notes
 
-The system is monitored for: pattern recognition accuracy (are the parallels structurally precise or merely suggestive?), field coherence stability (do the parallels hold under rigorous mathematical scrutiny?), implementation viability (can cross-domain tools actually produce useful results?), and scale transition fidelity (do the parallels persist across all magnification levels or break down at specific scales?).
+The standing checks for every entry: Is the parallel structurally precise or merely suggestive — and have we labelled it as whichever it is? Does it survive the consequence test, doing work a plainer description would not? Where does it break, and is the break named? What would change our minds?
 
-This is a living index. It updates as the research program advances.
+This is a living index; it updates when a study earns a stronger claim, loses one, or joins Study 4 among the dead ends. The cost is glamour — "six analogies, one dead end" travels less well than "six findings." The gain is a map a reader can trust and use, which was the point of drawing it.
 
 ---
 
