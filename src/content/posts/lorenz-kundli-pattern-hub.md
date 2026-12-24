@@ -47,7 +47,7 @@ Read through Kha-Ba-La, every pattern-recognition system can be checked against 
 
 **When inertia (La) is absent** — when nothing resists, repeats, or holds a shape long enough to be noticed — each insight dies in isolation. A personal revelation about your own chart never gets tested against how the same pattern operates in your family system, in the astrological tradition's institutional reproduction, or in the planetary weather itself. You get the map of one room but never see the building.
 
-The Lorenz-Kundli parallel only holds when all three forces are present. The witness sees the pattern. The body feels it. Inertia — the pattern's refusal to dissolve on first contact — shows where else it lives.
+I use Kha-Ba-La here to ask what the Lorenz-Kundli analogy helps us notice. The witness sees the pattern. The body feels it. Inertia — the pattern's refusal to dissolve on first contact — shows where else it lives.
 
 ## Core Parallels
 
