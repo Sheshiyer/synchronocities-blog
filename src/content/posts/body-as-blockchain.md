@@ -9,7 +9,7 @@ identity: The Witness
 revolution: 1
 draft: false
 excerpt: 'The body read as a distributed ledger, by declared analogy: epigenetic marks, tissue tension, neural weights as records that persist and constrain. Biological record-keeping is real; the blockchain is the picture, with limits stated.'
-featured_image: /cards/sync-body-blockchain.webp
+featured_image: /cards/sync-body-as-blockchain.webp
 tags:
   - body
   - blockchain

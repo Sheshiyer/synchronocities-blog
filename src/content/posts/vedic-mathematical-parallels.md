@@ -137,4 +137,4 @@ The seers and the mathematicians were not examining the same runtime. They were 
 
 ---
 
-*This document is part of the Lorenz-Kundli Pattern Recognition series exploring mathematical-mystical parallels across the pattern space of consciousness.*
+*From **A Ledger of Resemblances**, a series exploring mathematical and mystical parallels across the pattern space of consciousness.*

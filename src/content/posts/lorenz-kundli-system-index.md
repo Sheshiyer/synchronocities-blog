@@ -1,7 +1,7 @@
 ---
-title: Lorenz-Kundli System Index
+title: A Ledger of Resemblances — Study Index
 date: 2026-02-08T00:00:00.000Z
-excerpt: 'A living map of the Lorenz-Kundli studies: six labelled analogies between chaos mathematics and Jyotish, what each one can actually do, where each one stops, and one honest dead end.'
+excerpt: 'Six studies from A Ledger of Resemblances, with what each analogy can do, where it stops, and one dead end.'
 featured_image: /cards/sync-system-index.webp
 tags:
   - lorenz-kundli
@@ -28,7 +28,7 @@ related_posts:
   - pattern-cross-reference-system
 hero:
   eyebrow: System Index
-  subtitle: A reference-first map of the Lorenz-Kundli studies — analogies, limits, and dead ends included.
+  subtitle: A guide to the six studies, with each analogy and its limits.
   variant: image
 experience:
   theme: codex
@@ -36,15 +36,15 @@ experience:
   density: minimal
 llm:
   start_priority: foundational
-  summary: A reference index for the Lorenz-Kundli program, mapping the six parallel studies and their research vectors.
+  summary: A reference index for the six studies in A Ledger of Resemblances and the questions they leave open.
   cluster: lorenz-kundli
   canonical_questions:
-    - What are the six Lorenz-Kundli parallel studies?
-    - Where should I start in the Lorenz-Kundli corpus?
+    - What are the six studies in A Ledger of Resemblances?
+    - Where should I start reading A Ledger of Resemblances?
     - Which essays document the implementation and research vectors?
 ---
 
-# Lorenz-Kundli System Index
+# A Ledger of Resemblances — Study Index
 
 This is the index — the `ls -la` of studies that set chaos theory beside Vedic astrology and ask what the juxtaposition teaches. It declares its genre here: a reference map, not a practice. The practice lives in the studies it points to, and in the reader testing an analogy against a chart, a week, a life.
 
@@ -54,7 +54,7 @@ One rule governs everything below: these are **labelled analogies**, not identit
 
 ### Primary Analysis
 
-The Lorenz-Kundli Pattern Analysis is the entry document. It sets out three proposed parallels, and the index now grades each one plainly.
+Start with [A Ledger of Resemblances](/posts/lorenz-kundli-pattern-hub). It sets out three proposed parallels, and the index now grades each one plainly.
 
 *Phase space* is a narrow, real analogy: a Lorenz system traces a trajectory; a chart is a snapshot whose emphasis dasha periods move over time. Drawing the second *as if* it were the first helps a reader see movement as a path, not a list. It does not make the chart a dynamical system — no differential equation, no measured state, no attractor in the mathematical sense.
 

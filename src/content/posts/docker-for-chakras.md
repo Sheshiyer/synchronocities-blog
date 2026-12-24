@@ -31,11 +31,12 @@ related_posts:
   - bioelectric-protocol
   - nadi-bioimpedance-protocol
 hero:
+  image: /cards/sync-docker-chakras.webp
   eyebrow: Namespace Architecture
   subtitle: "The chakra system read as containerization architecture — analogy with limits. When the boundaries hold, the system runs cleanly."
   variant: image
 prompts:
-  card_image: "The World (XXI) reimagined through a containerization analogy. The central glowing body carries seven chakra points, each pictured beside a Docker-style box with resource usage: CPU, memory, network I/O. Container names: muladhara-deploy, svadhisthana-service, manipura-api, anahata-db, vishuddha-queue, ajna-cache, sahasrara-orch. Lines between boxes are labeled with TCP ports, as metaphor for interference and boundaries. Gold, emerald, terminal green on black."
+  card_image: "The World (XXI) reimagined through a containerization analogy. The central glowing body carries seven chakra points, each pictured beside a Docker-style box with resource usage: CPU, memory, network I/O. Container names: muladhara-deploy, svadhisthana-service, manipura-api, anahata-db, vishuddha-queue, ajna-cache, sahasrara-orch. Unlabelled lines between the boxes suggest interference and boundaries. Gold, emerald, terminal green on black."
   hero_image: "A human silhouette overlaid with Docker-container panels, one beside each chakra point in a declared analogy, each panel showing a resource monitor. Green lines picture healthy communication, red lines picture port conflicts — interference between roles, not literal traffic. A docker-compose.yaml overlay suggests orchestration config. Dark background, glowing green and blue terminal aesthetic, 16:9."
 ---
 

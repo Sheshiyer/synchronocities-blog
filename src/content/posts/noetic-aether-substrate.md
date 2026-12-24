@@ -9,7 +9,7 @@ identity: The Theorist
 revolution: 1
 draft: false
 excerpt: "Sit long enough and there is a hum beneath the breath. This essay reads that hum through the anandamaya kosha and a house model of consciousness as substrate — a metaphysical proposal held beside physics, not passed off as it."
-featured_image: /cards/sync-noetic-aether.webp
+featured_image: /cards/sync-noetic-aether-substrate.webp
 tags:
   - noetic-aether
   - consciousness
@@ -41,6 +41,7 @@ related_posts:
   - water-fourth-phase
   - three-modes-of-intelligence
 hero:
+  image: /cards/sync-noetic-aether-substrate.webp
   eyebrow: House Model — Metaphysics, Owned
   subtitle: "The anandamaya kosha read as substrate: a proposal about the hum beneath the breath, and where the proposal stops."
   variant: image

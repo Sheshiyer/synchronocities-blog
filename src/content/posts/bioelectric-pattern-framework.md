@@ -2,7 +2,7 @@
 title: 'The Bioelectric Pattern Framework: Reading Cells as Memory'
 date: 2025-11-25T00:00:00.000Z
 excerpt: Bioelectric patterning is real developmental biology; reading it as the body's oldest memory system, and trauma as charge gradient, is this framework's labelled analogy — with the boundary between the two stated.
-featured_image: /cards/sync-bioelectric-field.webp
+featured_image: /cards/sync-bioelectric-pattern-framework.webp
 tags:
   - bioelectric
   - patterns

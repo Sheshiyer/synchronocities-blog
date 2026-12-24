@@ -1,3 +1,4 @@
+import { formatArchiveLabel, formatArchiveTerms } from './archiveLabels.ts';
 import {
   extractReadingMetadata,
   normalizePostEntry,
@@ -157,7 +158,7 @@ export function buildConceptFacets(records: ArchiveRecord[]): ConceptFacet[] {
     const seen = new Set<string>();
     for (const concept of record.concepts) {
       if (!concept) continue;
-      const normalized = concept.trim();
+      const normalized = formatArchiveLabel(concept.trim());
       if (normalized.length === 0) continue;
       if (seen.has(normalized)) continue;
       seen.add(normalized);
@@ -203,7 +204,7 @@ export function buildTopicFacets(records: ArchiveRecord[]): TopicFacet[] {
   const counts = new Map<string, number>();
 
   for (const record of records) {
-    const topics = new Set([...record.concepts, ...record.tags].filter(Boolean));
+    const topics = formatArchiveTerms([...record.concepts, ...record.tags].filter(Boolean));
     for (const topic of topics) {
       counts.set(topic, (counts.get(topic) ?? 0) + 1);
     }
@@ -216,13 +217,12 @@ export function buildTopicFacets(records: ArchiveRecord[]): TopicFacet[] {
 
 export function buildSearchIndex(records: ArchiveRecord[]): SearchIndexEntry[] {
   return records.map((record) => {
+    const metadataTerms = [...record.tags, ...record.concepts, record.series, record.llmCluster];
     const terms = uniqueTerms([
       record.title,
       record.excerpt,
-      ...record.tags,
-      ...record.concepts,
-      record.series,
-      record.llmCluster,
+      ...metadataTerms,
+      ...metadataTerms.filter((term): term is string => Boolean(term)).map(formatArchiveLabel),
     ]);
 
     return {
@@ -431,7 +431,9 @@ function matchesTopic(record: ArchiveRecord, topic: string): boolean {
     return true;
   }
 
-  return [...record.concepts, ...record.tags].some((value) => value.toLowerCase() === normalizedTopic);
+  return [...record.concepts, ...record.tags].some(
+    (value) => value.toLowerCase() === normalizedTopic || formatArchiveLabel(value).toLowerCase() === normalizedTopic,
+  );
 }
 
 function tokenize(value: string): string[] {

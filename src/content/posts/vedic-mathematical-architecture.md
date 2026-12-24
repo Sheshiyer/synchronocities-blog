@@ -116,4 +116,4 @@ The final step is smaller and more honest: keep the shelves, keep the analogies 
 
 ---
 
-*This document is part of the Lorenz-Kundli Pattern Recognition series exploring mathematical-mystical parallels across the pattern space of consciousness.*
+*From **A Ledger of Resemblances**, a series exploring mathematical and mystical parallels across the pattern space of consciousness.*

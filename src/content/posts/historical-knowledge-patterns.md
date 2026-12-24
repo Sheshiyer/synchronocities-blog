@@ -91,7 +91,7 @@ Mathematical knowledge travels: Indian numerals westward through Arabic scholars
 ### Independent Rediscovery
 Independent discovery, where the structures are truly identical and contact truly excluded — Pingala and Fibonacci is the clean local example — does suggest the structure was there to be found. The implication holds exactly as far as the identity and the isolation are proven, and no further.
 
-The Lorenz–Kundli parallels do not strengthen that case. Lorenz's sensitive dependence, fractal structure, and bounded aperiodic trajectories are proven properties of equations; the chart tradition has thresholds, nested re-readings, and a fixed calendar. Resemblance at the level of vocabulary is not convergent discovery.
+The parallels in the ledger do not strengthen that case. Lorenz's sensitive dependence, fractal structure, and bounded aperiodic trajectories are proven properties of equations; the chart tradition has thresholds, nested re-readings, and a fixed calendar. Resemblance at the level of vocabulary is not convergent discovery.
 
 ## Consciousness Technologies
 
@@ -111,4 +111,4 @@ Some patterns belong to mathematics itself — the recurrence in Pingala and Fib
 
 ---
 
-*This document is part of the Lorenz-Kundli Pattern Recognition series exploring mathematical-mystical parallels across the pattern space of consciousness.*
+*From **A Ledger of Resemblances**, a series exploring mathematical and mystical parallels across the pattern space of consciousness.*

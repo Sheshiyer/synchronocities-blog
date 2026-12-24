@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { formatArchiveTerms } from '../lib/archiveLabels.ts';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -32,6 +33,7 @@ export default function NextPostReveal({
   tags = [],
   returnHref = '/',
 }: NextPostProps) {
+  const displayTags = formatArchiveTerms(tags);
   const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
   const wrapRef = useRef<HTMLDivElement>(null);
   const pinRef = useRef<HTMLDivElement>(null);
@@ -324,12 +326,12 @@ export default function NextPostReveal({
             Revolution {revolution}
           </span>
 
-          {tags.length > 0 && (
+          {displayTags.length > 0 && (
             <div
               className="flex flex-wrap justify-center"
               style={{ gap: '0.6vw', marginTop: '2vh', maxWidth: '60vw' }}
             >
-              {tags.map((tag, i) => (
+              {displayTags.map((tag, i) => (
                 <span
                   key={i}
                   style={{

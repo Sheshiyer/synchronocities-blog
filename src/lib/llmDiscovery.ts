@@ -1,3 +1,4 @@
+import { formatArchiveLabel, formatArchiveTerms } from './archiveLabels.ts';
 import {
   buildArchiveDataset,
   getArchivePreset,
@@ -31,6 +32,7 @@ export interface LlmDiscoveryRecord {
     startPriority: string;
     summary?: string;
     cluster?: string;
+    clusterLabel?: string;
     canonicalQuestions: string[];
   };
   relatedPosts: string[];
@@ -68,6 +70,8 @@ export function buildLlmDiscoveryRecords(entries: PostEntryLike[], site: string)
     .map((entry) => {
       const normalized = normalizePostEntry(entry);
       const reading = extractReadingMetadata(entry.body ?? '');
+      const cluster = normalized.llm.cluster;
+      const clusterLabel = cluster ? formatArchiveLabel(cluster) : undefined;
 
       return {
         slug: normalized.slug,
@@ -75,8 +79,8 @@ export function buildLlmDiscoveryRecords(entries: PostEntryLike[], site: string)
         title: normalized.title,
         date: normalized.date.toISOString().split('T')[0],
         excerpt: normalized.excerpt,
-        tags: normalized.tags,
-        concepts: normalized.concepts,
+        tags: formatArchiveTerms(normalized.tags),
+        concepts: formatArchiveTerms(normalized.concepts),
         articleMode: normalized.articleMode,
         entryKind: normalized.entryKind,
         foundational: normalized.foundational,
@@ -89,7 +93,8 @@ export function buildLlmDiscoveryRecords(entries: PostEntryLike[], site: string)
         llm: {
           startPriority: normalized.llm.startPriority,
           summary: normalized.llm.summary,
-          cluster: normalized.llm.cluster,
+          cluster,
+          clusterLabel: clusterLabel === cluster ? undefined : clusterLabel,
           canonicalQuestions: normalized.llm.canonicalQuestions,
         },
         relatedPosts: normalized.relatedPosts,
@@ -209,7 +214,8 @@ export function buildLlmsFullTxt(entries: PostEntryLike[], site: string, generat
     if (record.concepts.length > 0) sections.push(`Concepts: ${record.concepts.join(', ')}`);
     sections.push(`Read time: ${record.readTimeMinutes} min`);
     sections.push(`Word count: ${record.wordCount}`);
-    if (record.llm.cluster) sections.push(`Cluster: ${record.llm.cluster}`);
+    const clusterLabel = record.llm.clusterLabel ?? record.llm.cluster;
+    if (clusterLabel) sections.push(`Cluster: ${clusterLabel}`);
     if (record.llm.canonicalQuestions.length > 0) {
       sections.push(`Canonical questions: ${record.llm.canonicalQuestions.join(' | ')}`);
     }
@@ -266,7 +272,7 @@ export function buildLlmsManifest(entries: PostEntryLike[], site: string, genera
 function formatGuidedRecord(site: string, record: ArchiveRecord): string {
   const url = `${site}/posts/${record.slug}/`;
   const kind = record.card ? `Travel Arc ${record.card}` : record.articleMode;
-  const concepts = record.concepts.slice(0, 4).join(', ');
+  const concepts = formatArchiveTerms(record.concepts).slice(0, 4).join(', ');
   const summary = record.excerpt ? `  ${record.excerpt}` : '';
   const conceptLine = concepts ? `  Concepts: ${concepts}` : '';
 
@@ -301,7 +307,8 @@ function summarizeClusters(records: ArchiveRecord[]) {
       continue;
     }
 
-    counts.set(record.llmCluster, (counts.get(record.llmCluster) ?? 0) + 1);
+    const clusterLabel = formatArchiveLabel(record.llmCluster);
+    counts.set(clusterLabel, (counts.get(clusterLabel) ?? 0) + 1);
   }
 
   return [...counts.entries()]

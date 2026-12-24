@@ -18,6 +18,7 @@
 import { readdir, readFile } from 'node:fs/promises';
 import { join, basename } from 'node:path';
 import { createHash } from 'node:crypto';
+import { formatArchiveTerms } from '../../src/lib/archiveLabels.ts';
 
 // ─────────────────────────────────────────────────────────────────────────
 // Args
@@ -142,8 +143,8 @@ async function loadPost(filepath: string): Promise<ParsedPost> {
     date: fm.date ? String(fm.date) : undefined,
     draft: fm.draft === true,
     hidden: fm.hidden === true,
-    tags: Array.isArray(fm.tags) ? fm.tags : undefined,
-    concepts: Array.isArray(fm.concepts) ? fm.concepts : undefined,
+    tags: Array.isArray(fm.tags) ? formatArchiveTerms(fm.tags) : undefined,
+    concepts: Array.isArray(fm.concepts) ? formatArchiveTerms(fm.concepts) : undefined,
     kosha: fm.kosha ? String(fm.kosha) : undefined,
     contentHash: hash,
     source_type: 'blog',

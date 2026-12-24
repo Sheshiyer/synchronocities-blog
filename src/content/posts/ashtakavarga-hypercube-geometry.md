@@ -128,4 +128,4 @@ What remains, with the analogy held at its proper strength: eight yes/no judgeme
 
 ---
 
-*This document is part of the Lorenz-Kundli Pattern Recognition series exploring mathematical-mystical parallels across the pattern space of consciousness.*
+*From **A Ledger of Resemblances**, a series exploring mathematical and mystical parallels across the pattern space of consciousness.*

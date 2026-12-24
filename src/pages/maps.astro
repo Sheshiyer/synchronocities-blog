@@ -7,6 +7,7 @@ import {
   getPinnedArchiveRecords,
 } from '../lib/archive';
 import SiteHeader from '../components/SiteHeader.astro';
+import { formatArchiveTerms, LEDGER_NAME } from '../lib/archiveLabels';
 
 const allPosts = await getCollection('posts', ({ data }) => !data.draft);
 const archiveDataset = buildArchiveDataset(allPosts);
@@ -61,7 +62,7 @@ function formatKind(record: (typeof archiveDataset.records)[number]) {
               class="mt-8 max-w-[58ch] text-base leading-relaxed sm:text-[1.04rem]"
               style="font-family: var(--font-body); color: var(--color-muted-silver); opacity: 0.78;"
             >
-              Hub entries gather an inquiry's threads in one place. Bioelectric systems. The consciousness stack. The Lorenz–Kundli mapping. The sonic-geometric program. Each map names a region; each region routes into the essays that develop it.
+              Hub entries gather an inquiry's threads in one place. Bioelectric systems. The consciousness stack. {LEDGER_NAME}. The sonic-geometric program. Each map names a region; each region routes into the essays that develop it.
             </p>
           </div>
         </div>
@@ -247,7 +248,7 @@ function formatKind(record: (typeof archiveDataset.records)[number]) {
                 <div class="col-span-12 sm:col-span-3 lg:col-span-3">
                   {record.concepts.length > 0 && (
                     <ul class="grid gap-1.5">
-                      {record.concepts.slice(0, 5).map((concept) => (
+                      {formatArchiveTerms(record.concepts).slice(0, 5).map((concept) => (
                         <li
                           class="text-[0.62rem] uppercase"
                           style="font-family: var(--font-mono); letter-spacing: 0.16em; color: var(--color-muted-silver); opacity: 0.55;"

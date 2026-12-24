@@ -87,4 +87,4 @@ The cost of the grander version was real: borrowed authority, a physics that was
 
 ---
 
-*Part of the Lorenz-Kundli series: mathematical and mystical patterns set side by side, each required to say what kind of claim it is making.*
+*From **A Ledger of Resemblances**: mathematical and mystical patterns set side by side, each required to say what kind of claim it is making.*

@@ -34,7 +34,7 @@ hero:
   subtitle: A nine-triangle figure, read by analogy as a processor for attention — an analogy with limits, held for over a thousand years of practice.
   variant: image
 prompts:
-  card_image: "The Hierophant (V) holds a glowing Sri Yantra beside a processor die, the two set in juxtaposition as analogy rather than identity. Annotation lines compare the yantra's triangle field with neural-network layers (Input, Hidden 1-4, Output, Bindu) as a reading, not a specification. The Hierophant's robe is patterned with circuit diagrams and lotus petals. Dark temple interior, amber torchlight and cool blue circuit glow."
+  card_image: "The Hierophant (V) holds a glowing Sri Yantra beside a processor die, the two set in juxtaposition as analogy rather than identity. Annotation lines compare the yantra's triangle field with neural-network layers (Input, Hidden, Output, Bindu) as a reading, not a specification. The Hierophant's robe is patterned with circuit diagrams and lotus petals. Dark temple interior, amber torchlight and cool blue circuit glow."
   hero_image: "A Sri Yantra drawn beside a neural-network architecture diagram, triangle intersections echoing glowing nodes across the gap between the two figures. Labels mark the comparison as analogy: ascending triangles beside a 'forward pass', descending beside a 'backward pass', the bindu beside an attractor in a loss landscape. Dark background, copper and teal, technical annotation style, 16:9."
 ---
 

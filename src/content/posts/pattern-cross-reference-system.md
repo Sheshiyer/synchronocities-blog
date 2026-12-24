@@ -64,7 +64,7 @@ The system organizes knowledge into four primary domains, each containing multip
 
 ### Domain 1: Mathematical-Spiritual Patterns
 
-This domain houses the six Lorenz-Kundli parallels that form the core of this article series:
+This domain houses the six studies at the heart of *A Ledger of Resemblances*:
 
 - **Vimshottari-Markov**: Temporal state evolution
 - **Graha-Cellular Automata**: Relational rule dynamics
@@ -155,4 +155,4 @@ The system follows three expansion guidelines: new patterns must connect to at l
 
 ---
 
-*Patterns connect across domains. Recognition enables integration. Cross-references reveal hidden relationships. This document is part of the Lorenz-Kundli Pattern Recognition series.*
+*Patterns connect across domains. Recognition enables integration. Cross-references reveal hidden relationships. From **A Ledger of Resemblances**.*

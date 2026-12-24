@@ -8,6 +8,7 @@ import {
   type ArchivePresetId,
   type ArchiveRecord,
 } from '../lib/archive.ts';
+import { formatArchiveLabel, formatArchiveTerms } from '../lib/archiveLabels.ts';
 
 interface ArchiveDiscoveryProps {
   dataset: ArchiveDataset;
@@ -275,7 +276,7 @@ export default function ArchiveDiscovery({ dataset }: ArchiveDiscoveryProps) {
                 }}
               >
                 {visibleTopics.map(({ topic, count }) => {
-                  const active = topic === activeTopic;
+                  const active = topic === formatArchiveLabel(activeTopic ?? '');
                   return (
                     <button
                       key={topic}
@@ -485,7 +486,7 @@ export default function ArchiveDiscovery({ dataset }: ArchiveDiscoveryProps) {
                     gap: '0.45rem',
                   }}
                 >
-                  {record.concepts.slice(0, 3).map((concept) => (
+                  {formatArchiveTerms(record.concepts).slice(0, 3).map((concept) => (
                     <span
                       key={`${record.slug}-${concept}`}
                       style={{
@@ -675,7 +676,7 @@ export default function ArchiveDiscovery({ dataset }: ArchiveDiscoveryProps) {
                     gap: '0.45rem',
                   }}
                 >
-                  {(record.concepts.length > 0 ? record.concepts : record.tags).slice(0, 4).map((topic) => (
+                  {formatArchiveTerms(record.concepts.length > 0 ? record.concepts : record.tags).slice(0, 4).map((topic) => (
                     <span
                       key={`${record.slug}-${topic}`}
                       style={{

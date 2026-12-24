@@ -36,7 +36,7 @@ hero:
   subtitle: "A doubling circuit in the digits, read as an analogy for cycles that turn, oscillate, and hold an axis — with the limits of that analogy stated."
   variant: image
 prompts:
-  card_image: "A hand-drawn doubling circuit — digits 1-2-4-8-7-5 in a ring, 3 and 6 oscillating, 9 fixed — drawn on obsidian beside, not wrapped around, a translucent torus outline, a dotted line between them labelled as analogy. Blueprint aesthetic, amber and cyan traces, XI inscribed in the margin."
+  card_image: "A hand-drawn doubling circuit — digits 1-2-4-8-7-5 in a ring, 3 and 6 oscillating, 9 fixed — drawn on obsidian beside, not wrapped around, a translucent torus outline, an unlabelled dotted line between them marking the analogy. Blueprint aesthetic, amber and cyan traces, XI inscribed in the margin."
   hero_image: "Two-panel drafting sheet: left, a colour-coded number map of the doubling circuit (red) and oscillation (blue); right, a translucent torus as a proposed visual analogy, separated by a visible gap and annotation marks. Dark background, architectural drafting style."
 ---
 

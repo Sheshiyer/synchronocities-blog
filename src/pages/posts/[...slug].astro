@@ -13,6 +13,7 @@ import ReadingProgress from '../../components/ReadingProgress';
 import ScrollReveal from '../../components/ScrollReveal';
 import JourneyProgress from '../../components/JourneyProgress';
 import NextPostReveal from '../../components/NextPostReveal';
+import { formatArchiveTerms } from '../../lib/archiveLabels';
 import PostTOC from '../../components/PostTOC';
 import BackToTop from '../../components/BackToTop';
 import RelatedPostModules from '../../components/RelatedPostModules.astro';
@@ -37,8 +38,8 @@ const card = post.data.card ? getCardByNumeral(post.data.card) : null;
 const palette = post.data.card ? getCardPalette(post.data.card) : null;
 const experience = post.data.card ? getCardExperience(post.data.card) : null;
 
-// For posts without card palette, use featured_image as hero
-const heroImage = palette?.textureSrc || normalizedPost.heroImage || null;
+// A post can place its featured portrait ahead of the shared Arcana artwork.
+const heroImage = post.data.hero?.image || palette?.textureSrc || normalizedPost.heroImage || null;
 const heroImageAsset = getOptimizedCardImage(heroImage);
 const heroImageSizes = '(max-width: 639px) calc(100vw - 2.5rem), (max-width: 1023px) calc(100vw - 4rem), (max-width: 1279px) 20rem, 22rem';
 
@@ -88,9 +89,9 @@ const prevArticleTheme = prevNormalizedPost ? getArticleThemeTokens(prevNormaliz
 const nextArticleTheme = nextNormalizedPost ? getArticleThemeTokens(nextNormalizedPost.experience.theme) : null;
 const prevRevealAccentColor = prevPalette?.accentColor || prevArticleTheme?.accentColor || '#8A9BA8';
 const nextRevealAccentColor = nextPalette?.accentColor || nextArticleTheme?.accentColor || '#C5A017';
-const nextRevealHeroImage = nextPalette?.textureSrc || nextNormalizedPost?.heroImage || nextPost?.data.featured_image;
+const nextRevealHeroImage = nextPost?.data.hero?.image || nextPalette?.textureSrc || nextNormalizedPost?.heroImage || nextPost?.data.featured_image;
 const returnToSpiralHref = post.data.card ? `/?card=${encodeURIComponent(post.data.card)}` : '/';
-const articleTags = normalizedPost.concepts.length > 0 ? normalizedPost.concepts : normalizedPost.tags;
+const articleTags = formatArchiveTerms(normalizedPost.concepts.length > 0 ? normalizedPost.concepts : normalizedPost.tags);
 const articleCanonicalUrl = new URL(Astro.url.pathname, Astro.site).toString();
 const articleImage = normalizedPost.heroImage || post.data.featured_image || '/images/og-default.png';
 const articleStructuredData = {

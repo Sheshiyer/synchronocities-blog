@@ -33,6 +33,7 @@ related_posts:
   - body-as-blockchain
   - fungal-intelligence-distributed-processing
 hero:
+  image: /cards/sync-water-fourth-phase.webp
   eyebrow: Biophysics
   subtitle: "Water at interfaces, in Pollack's and Ho's proposals: what is measured, what is disputed, and what the Temperance image can honestly carry."
   variant: image

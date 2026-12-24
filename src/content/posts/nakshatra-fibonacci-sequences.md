@@ -135,4 +135,4 @@ The seers divided the ecliptic into 27 equal mansions and quartered them. That i
 
 ---
 
-*This document is part of the Lorenz-Kundli Pattern Recognition series exploring mathematical-mystical parallels across the pattern space of consciousness.*
+*From **A Ledger of Resemblances**, a series exploring mathematical and mystical parallels across the pattern space of consciousness.*

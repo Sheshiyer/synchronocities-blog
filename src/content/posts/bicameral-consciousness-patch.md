@@ -35,11 +35,12 @@ related_posts:
   - semantic-trauma
   - your-consciousness-needs-better-error-handling
 hero:
+  image: /cards/sync-bicameral-mind.webp
   eyebrow: Paleopsychology
   subtitle: "Jaynes's hypothesis: introspective self-awareness as a ~3,000-year-old patch on an older architecture. Contested, and read here as such."
   variant: image
 prompts:
-  card_image: "The Tower (XVI) struck by lightning — the tower is a human brain rendered as architectural structure, visualising Jaynes's contested hypothesis: one hemisphere illuminated with a speech scroll, the voice of command; the other in shadow, listening. The lightning marks the proposed transition, a question held in storm clouds rendered as probability distributions. Figures falling from the tower are fragments of an older cognitive architecture, as the hypothesis pictures it."
+  card_image: "The Tower (XVI) is struck by lightning on one side of a visible gap. Across the gap is a separate schematic of a human brain illustrating Jaynes's contested hypothesis. One hemisphere shares the space with an unlettered speech scroll, suggesting a voice of command. The other is in shadow, listening. A broken dotted line suggests the comparison. The lightning signifies a proposed transition. Rough probability-like patterns in the storm clouds and fragments falling from the tower give the scene a speculative character. No text."
   hero_image: "A dashed timeline visualising a proposal, not a settled history: Jaynes's bicameral era (divine voices pictured as API calls), a transition period around the Late Bronze Age collapse, and modern introspective self-awareness, each stage a brain-architecture diagram with a question mark over the joins. Archaeological artifacts along the bottom: Iliad, Upanishads, Plato. Scientific visualization, hypothesis framing kept visible."
 ---
 

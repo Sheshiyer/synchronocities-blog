@@ -1,5 +1,5 @@
 ---
-title: "The Lorenz-Kundli Analogy — Chaos Theory Beside the Vedic Chart"
+title: "Chaos Theory Beside the Vedic Chart"
 date: 2026-05-19T00:00:00.000Z
 card: "X"
 suit: disks

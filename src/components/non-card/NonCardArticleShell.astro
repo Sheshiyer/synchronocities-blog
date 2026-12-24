@@ -5,6 +5,7 @@ import RelatedPostModules from '../RelatedPostModules.astro';
 import NoesisDiscovery from '../NoesisDiscovery.astro';
 import ArticleConversation from '../ArticleConversation.astro';
 import { buildNonCardArticleModel } from '../../lib/nonCardArticle.ts';
+import { formatArchiveTerms } from '../../lib/archiveLabels.ts';
 
 const {
   post,
@@ -20,6 +21,7 @@ const model = buildNonCardArticleModel(
 );
 
 const showRail = normalizedPost.experience.rail !== 'none';
+const concepts = formatArchiveTerms(normalizedPost.concepts);
 const subtitle = normalizedPost.hero.subtitle ?? normalizedPost.excerpt;
 const importedAt = normalizedPost.sourceBridge.importedAt
   ? new Date(normalizedPost.sourceBridge.importedAt).toLocaleDateString('en-US', {
@@ -129,9 +131,9 @@ const sourceBridgeVisible = Boolean(
           {/* llm.startPriority used for scoring, not rendered to readers */}
         </div>
 
-        {normalizedPost.concepts.length > 0 && (
+        {concepts.length > 0 && (
           <div class="non-card-chip-list">
-            {normalizedPost.concepts.slice(0, 6).map((concept) => (
+            {concepts.slice(0, 6).map((concept) => (
               <span class="non-card-chip">{concept}</span>
             ))}
           </div>
@@ -363,7 +365,7 @@ const sourceBridgeVisible = Boolean(
                 <section class="non-card-panel">
                   <h2>Key Concepts</h2>
                   <div class="non-card-chip-list">
-                    {normalizedPost.concepts.slice(0, 8).map((concept) => (
+                    {concepts.slice(0, 8).map((concept) => (
                       <span class="non-card-chip">{concept}</span>
                     ))}
                   </div>

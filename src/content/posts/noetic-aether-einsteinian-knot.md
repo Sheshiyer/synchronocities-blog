@@ -2,7 +2,7 @@
 title: "Noetic Aether: A Metaphysical Proposal Beside Relativity"
 date: 2026-02-10T00:00:00.000Z
 excerpt: 'The noetic aether as an owned metaphysical proposal — consciousness as fundamental, matter as derivative — set beside relativity without pretending relativity is broken or that the proposal is physics.'
-featured_image: /cards/sync-noetic-aether.webp
+featured_image: /cards/sync-noetic-aether-einsteinian-knot.webp
 tags:
   - lorenz-kundli
   - noetic
@@ -76,10 +76,10 @@ Protein folding shows the cost of overreach. AlphaFold and its successors predic
 
 Physics did not abandon metaphysics in a fit of absent-mindedness; it bracketed questions it could not operationalise, and the bracketing bought a century of precision. The bracket is not a refutation. Newton indeed described gravity without explaining its mechanism — and the honest sequel is that general relativity explains more, not that explanation is impossible or that any metaphysics may move into the remaining space rent-free.
 
-So the knot is cut differently than first advertised. Not by restoring metaphysics *to* physics, as if physics were incomplete without our aether, but by restoring honesty to both: physics describing patterns in measurement with unmatched discipline; metaphysics interpreting what those patterns might mean, under its own name, at its own risk. The Lorenz-Kundli series lives on that boundary. Mathematical structures describe; Vedic and contemplative systems interpret; the reader adjudicates, in the only laboratory any of us finally has — a life, examined.
+So the knot is cut differently than first advertised. Not by restoring metaphysics *to* physics, as if physics were incomplete without our aether, but by restoring honesty to both: physics describing patterns in measurement with unmatched discipline; metaphysics interpreting what those patterns might mean, under its own name, at its own risk. *A Ledger of Resemblances* lives on that boundary. Mathematical structures describe; Vedic and contemplative systems interpret; the reader adjudicates, in the only laboratory any of us finally has — a life, examined.
 
 The cost of the grander telling was borrowed authority and a physics misdescribed to make room for us. The gain of this one is smaller and real: a model you can hold without lying, a boundary you can see, and an open question — why is there experience at all? — left open, where it can keep working on you.
 
 ---
 
-*Part of the Lorenz-Kundli series: mathematical and mystical patterns set side by side, each required to say what kind of claim it is making.*
+*From **A Ledger of Resemblances**: mathematical and mystical patterns set side by side, each required to say what kind of claim it is making.*

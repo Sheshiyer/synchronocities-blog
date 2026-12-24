@@ -32,6 +32,7 @@ related_posts:
   - pharmacos-protocol
   - sacred-runtime-bali-padiyami
 hero:
+  image: /cards/sync-hidden-history.webp
   eyebrow: Epistemology
   subtitle: "Forgetting is not only passive decay. It is also selection — and selection can be studied without turning every anomaly into a suppressed truth."
   variant: image

@@ -29,6 +29,7 @@ related_posts:
   - root-access-to-reality
   - pain-information-architecture
 hero:
+  image: /cards/sync-semantic-trauma.webp
   eyebrow: Syntax Repair
   subtitle: "Read through the syntax analogy: trauma can break the grammar in which memory is written — and grammar, unlike fate, can be relearned."
   variant: image

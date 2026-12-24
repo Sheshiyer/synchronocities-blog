@@ -149,4 +149,4 @@ The three operate as a loop: Kha witnesses, Ba hosts, La resists collapse into a
 
 ---
 
-*This document is part of the Lorenz-Kundli Pattern Recognition series exploring mathematical-mystical parallels across the pattern space of consciousness.*
+*From **A Ledger of Resemblances**, a series exploring mathematical and mystical parallels across the pattern space of consciousness.*

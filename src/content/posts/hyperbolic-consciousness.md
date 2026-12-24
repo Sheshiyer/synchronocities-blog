@@ -156,7 +156,7 @@ These four regimes are a useful catalogue of feedback behaviours, not an exhaust
 
 The chart that emerges when you cross Emilsson's curvature ladder (vertical: energy) with this feedback ontology (horizontal: information content) is the consciousness thermometer. Not a single number — a coordinate pair. Energy AND information.
 
-In the model's placement: samadhi in the upper-left, high energy and perfect symmetry; psychotic break in the upper-right, high energy and pure noise; creative flow at the center, the strange-attractor regime. The [Lorenz-Kundli program](/posts/lorenz-kundli-pattern-hub) was already mapping this landscape by analogy. The Lorenz attractor is literally a strange attractor in its own phase space; its placement on this chart is the analogy, not an identity.
+In the model's placement: samadhi in the upper-left, high energy and perfect symmetry; psychotic break in the upper-right, high energy and pure noise; creative flow at the center, the strange-attractor regime. The [Ledger of Resemblances](/posts/lorenz-kundli-pattern-hub) was already mapping this landscape by analogy. The Lorenz attractor is literally a strange attractor in its own phase space; its placement on this chart is the analogy, not an identity.
 
 ## The Three Trajectories and the Annealing Gate
 
@@ -200,7 +200,7 @@ LLM "hallucination" at high temperature can be pictured, in the model, as amnesi
 
 Flat space constrains periodic symmetry to seventeen groups; hyperbolic space admits infinitely many tilings. Temperature moves between regimes in crystal lattices and, formally, in LLM token distributions. In kale leaves and DMT reports it is a picture for loosening constraint — and in equatorial-versus-polar cognition it is not a parameter at all, only a flattening story this post declines.
 
-At the personal scale, exponentials are hard to intuit; flat-space calibration is the model's picture for why. At the interpersonal scale, small misunderstandings can widen faster than reconciliation closes them — pictured, not measured, as divergence. At the systemic scale, exponential curves outran linear planning in 2020; calling governments Euclidean names the mismatch, it does not explain it. At the cosmic scale, the [Lorenz-Kundli program](/posts/lorenz-kundli-system-index) maps trajectories through this landscape by analogy — twelve houses as coordinates, planetary periods as limit-cycle-like returns. The analogy is the program's, with the limits that implies.
+At the personal scale, exponentials are hard to intuit; flat-space calibration is the model's picture for why. At the interpersonal scale, small misunderstandings can widen faster than reconciliation closes them — pictured, not measured, as divergence. At the systemic scale, exponential curves outran linear planning in 2020; calling governments Euclidean names the mismatch, it does not explain it. At the cosmic scale, the [Ledger of Resemblances](/posts/lorenz-kundli-system-index) maps trajectories through this landscape by analogy — twelve houses as coordinates, planetary periods as limit-cycle-like returns. The analogy is the program's, with the limits that implies.
 
 The [Vedic astronomical systems](/posts/vedic-mathematical-parallels) are not proto-science waiting for validation; they are maps in their own grammar. Sanskrit, in this post's analogy, works like a traversal instrument for branching meaning — the Poincaré disk as image for how a [finite phonemic sequence](/posts/nakshatra-fibonacci-sequences) can hold more sense than a flat reading expects. Image, not equivalence.
 
@@ -256,7 +256,7 @@ This is the subject of the next article.
 
 **La** — Inertia. Resistance. Friction. Sculpting material. In the Kha-Ba-La triad: the Euclidean flatness that constrains Ba's perception. La is not the enemy — La is the ground you push off from. Annealing metabolizes La. Temperature modulates La. Language traverses La.
 
-**[Lorenz-Kundli Mapping](/posts/lorenz-kundli-pattern-hub)** — The research program documenting structural parallels between Lorenz strange attractors (chaos theory, 1963) and Kundli charts (Vedic astronomy, ~3000 years ago). Both systems represent the evolution of a complex dynamic system in geometric phase space. The Lorenz attractor is a strange attractor on the Energy-Information landscape; the [Vimshottari Dasha](/posts/vimshottari-dasha-markov-chains) sequence is a 120-year limit cycle.
+**[A Ledger of Resemblances](/posts/lorenz-kundli-pattern-hub)** — The research program documenting structural parallels between Lorenz strange attractors (chaos theory, 1963) and Kundli charts (Vedic astronomy, ~3000 years ago). Both systems represent the evolution of a complex dynamic system in geometric phase space. The Lorenz attractor is a strange attractor on the Energy-Information landscape; the [Vimshottari Dasha](/posts/vimshottari-dasha-markov-chains) sequence is a 120-year limit cycle.
 
 **Poincaré Disk** — A model that represents infinite hyperbolic area within a finite circle. Detail increases infinitely toward the boundary. Hyperbolic tilings rendered in this model appear to have fractal detail at the edges — because they do. Used in this article as an analogy for how Sanskrit compresses infinite semantic branching into finite phonemic sequence.
 

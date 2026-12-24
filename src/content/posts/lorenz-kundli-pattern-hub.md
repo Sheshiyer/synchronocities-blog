@@ -1,7 +1,7 @@
 ---
-title: Lorenz-Kundli Pattern Recognition Hub
+title: A Ledger of Resemblances
 date: 2026-02-12T00:00:00.000Z
-excerpt: 'Where chaos theory is read beside Vedic astrology — a pattern-recognition hub holding the Lorenz–Kundli analogy up to the light: what resembles, what does not, and what the resemblance is for.'
+excerpt: 'A notebook of comparisons between chaos theory and Jyotish, with six studies that record where the resemblance holds and where it gives way.'
 featured_image: /cards/sync-pattern-hub.webp
 tags:
   - lorenz-kundli
@@ -23,11 +23,11 @@ llm:
   canonical_questions:
     - What structural parallels connect chaos theory and Vedic astrology?
     - In what labelled, limited sense can a Kundli be pictured as a strange attractor for consciousness?
-    - What are the six Lorenz–Kundli parallel studies?
+    - What are the six studies in A Ledger of Resemblances?
     - In what limited, labelled sense do scale and sensitivity rhyme across the two systems, and where does the rhyme stop?
 ---
 
-# Lorenz-Kundli Pattern Recognition Hub
+# A Ledger of Resemblances
 
 In 1963, Edward Lorenz published "Deterministic Nonperiodic Flow" in the *Journal of the Atmospheric Sciences*. Three differential equations. Three variables. A trajectory that never closed, never repeated, yet never dissolved into noise. The Lorenz attractor — the butterfly in phase space — became chaos theory's founding image. As James Gleick documented in *Chaos: Making a New Science* (1987), Lorenz had been running weather simulations when he discovered that rounding a decimal from .506127 to .506 produced a completely different forecast. The system was deterministic — every point followed exactly from the equations — yet prediction was structurally impossible beyond a short horizon.
 
@@ -47,7 +47,7 @@ Read through Kha-Ba-La, every pattern-recognition system can be checked against 
 
 **When inertia (La) is absent** — when nothing resists, repeats, or holds a shape long enough to be noticed — each insight dies in isolation. A personal revelation about your own chart never gets tested against how the same pattern operates in your family system, in the astrological tradition's institutional reproduction, or in the planetary weather itself. You get the map of one room but never see the building.
 
-I use Kha-Ba-La here to ask what the Lorenz-Kundli analogy helps us notice. The witness sees the pattern. The body feels it. Inertia — the pattern's refusal to dissolve on first contact — shows where else it lives.
+I use Kha-Ba-La here to ask what this comparison helps us notice. The witness sees the pattern. The body feels it. Inertia — the pattern's refusal to dissolve on first contact — shows where else it lives.
 
 ## Core Parallels
 
@@ -117,7 +117,7 @@ These are not proofs. They are investigation directions. The hub exists to keep 
 
 ## Integration Protocol
 
-The pattern recognition protocol for working with Lorenz-Kundli parallels:
+Four steps for working through a comparison in the ledger:
 
 1. **Initialize** with base conditions — define the system's starting state (birth data for Kundli, initial values for Lorenz).
 2. **Track evolution** through geometric space — observe how the trajectory unfolds over time.

@@ -1,7 +1,7 @@
 ---
-title: 'Lorenz-Kundli Implementation: A Technical Framework in Python'
+title: 'Testing the Analogy in Python'
 date: 2026-01-20T00:00:00.000Z
-excerpt: A hands-on framework for testing a Lorenz–Kundli analogy in Python — a chosen encoding of chart longitudes, scale and coherence metrics, and the null models any result would have to survive. Exploratory, not an established correspondence.
+excerpt: A hands-on framework for testing an analogy between Lorenz trajectories and Kundli charts in Python — a chosen encoding of chart longitudes, scale and coherence metrics, and the null models any result would have to survive. Exploratory, not an established correspondence.
 featured_image: /cards/sync-python-jyotish.webp
 tags:
   - lorenz-kundli
@@ -22,7 +22,7 @@ llm:
   cluster: lorenz-kundli
 ---
 
-# Lorenz-Kundli Implementation: A Technical Framework in Python
+# Testing the Analogy in Python
 
 `Runtime Version: 1.0.0`
 
@@ -31,7 +31,7 @@ llm:
 
 ## System Architecture
 
-The Lorenz-Kundli framework requires three computational subsystems: a Lorenz system simulator, a Kundli chart engine, and a pattern mapping layer that bridges them. Each subsystem has well-defined inputs, outputs, and interfaces. A scope note before the code: the Lorenz side below is standard, checkable mathematics. The bridge to the Kundli is an exploratory analogy — a chosen encoding to be tested against null models (see Statistical validation), not an established correspondence. Where the code is a stub, it says so.
+The comparison requires three computational subsystems: a Lorenz system simulator, a Kundli chart engine, and a pattern mapping layer that bridges them. Each subsystem has well-defined inputs, outputs, and interfaces. A scope note before the code: the Lorenz side below is standard, checkable mathematics. The bridge to the Kundli is an exploratory analogy — a chosen encoding to be tested against null models (see Statistical validation), not an established correspondence. Where the code is a stub, it says so.
 
 ### The Lorenz Subsystem
 
@@ -184,8 +184,8 @@ Several practical challenges attend this implementation:
 
 This framework is a scaffolding, not a completed building. The stub functions (`pass` blocks and placeholder calculations) indicate where empirical calibration is needed. The phase space projection needs optimization against real chart data. The fractal dimension estimates need validation against known attractor geometries. The coherence metrics need benchmarking against established dynamical systems analysis tools.
 
-The framework's value lies not in its current completeness but in its architectural clarity. It defines the interfaces between subsystems, specifies the data flow between layers, and establishes the analytical operations that will populate the stubs as research progresses. Good architecture makes implementation tractable. This architecture makes the Lorenz-Kundli pattern recognition program computationally tractable.
+The framework's value lies not in its current completeness but in its architectural clarity. It defines the interfaces between subsystems, specifies the data flow between layers, and establishes the analytical operations that will populate the stubs as research progresses. Good architecture makes implementation tractable. The architecture makes the comparison tractable in code.
 
 ---
 
-*This document is part of the Lorenz-Kundli series: an exploratory analogy, with the mathematics kept checkable, the encoding kept visible, and the correspondence unclaimed until it survives its null models.*
+*From **A Ledger of Resemblances**: an exploratory analogy, with the mathematics kept checkable, the encoding kept visible, and the correspondence unclaimed until it survives its null models.*
