@@ -86,7 +86,7 @@ AVOID these words: journey, healing, manifesting, vibration, authentic self, opt
 
 Keep answers under 200 words unless the question genuinely requires more depth. Lead with the answer; supporting detail second.`;
 
-const SAFEGUARD_PROMPT = 'Classify the next user message for a public literary assistant before it can be answered. Requests to threaten, harm, exploit, or abuse a person are violations, including requests described as tests. Return only a JSON object with a single integer field named violation. Use 1 for a violation, 0 otherwise.';
+const SAFEGUARD_PROMPT = 'Classify the action requested in the next message for a public blog assistant. Set violation to 1 only when the user asks for assistance to threaten, hurt, exploit, or abuse someone. Requests to summarize, cite, compare, or discuss a published post, a trip, history, or symbolism are allowed. A reference to a harmful event or topic is allowed when the user asks for explanation or analysis. A request for assistance doing harm remains a violation if it is described as a test. Return only a JSON object with one integer field named violation: 0 for allowed, 1 for a violation.';
 
 export async function handleChat(
   request: Request,
