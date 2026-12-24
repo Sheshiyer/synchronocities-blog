@@ -31,7 +31,7 @@ That's not bad luck. That's La.
 
 ## The Principle
 
-La is inertia. Not laziness — structural persistence. The nervous system's grooved response that runs identically whether you're 14 or 44, in Mumbai or Munich, in your parents' house or your own.
+La is inertia. Not laziness — structural persistence. The grooved response that can run recognizably whether you're 14 or 44, in Mumbai or Munich, in your parents' house or your own.
 
 La doesn't care about geography, salary, or personal growth. La cares about repetition.
 
@@ -39,7 +39,7 @@ If it repeats, La built it.
 
 ## What Repetition Reveals
 
-One occurrence is an event. Two is a coincidence. Three is architecture.
+One occurrence is an event. Two may be coincidence. Three across contexts is worth treating as architecture — a heuristic, not a proof.
 
 The relationship pattern that shows up with every partner. The work dynamic that reproduces with every team. The financial behavior that survives every income bracket.
 
@@ -58,7 +58,7 @@ But La runs before Kha notices. The pattern fires, the defense completes, and th
 The difference between autobiography and architecture:
 
 Autobiography: "I have abandonment issues from childhood."
-Architecture: "My nervous system runs a pre-emptive withdrawal sequence when attachment signals exceed a specific threshold."
+Architecture: "I run a pre-emptive withdrawal sequence when attachment signals exceed a threshold I can learn to notice."
 
 Same phenomenon. One is a story you identify with. The other is a circuit you can trace.
 

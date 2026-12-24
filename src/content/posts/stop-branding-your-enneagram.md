@@ -38,7 +38,7 @@ You learn your type. You perform it. You build an identity around a diagnostic r
 
 That is inertia using the observer's instruments to deepen its own grooves. The tool designed to illuminate the defense mechanism becomes the defense mechanism's marketing department.
 
-Your type is not your personality. It is the defense architecture your nervous system defaults to under load. Not identity. Stress signature. Each type maps to a specific hormone your body over-produces when self-awareness drops offline.
+Your type is not your personality. It is the defense architecture your nervous system defaults to under load. Not identity. Stress signature. In this series' house model, each type is paired with a hormone as an analogy for its stress register — a proposed correspondence to test against your own observation, not an established over-production finding.
 
 ## Why Quizzes Fail and Pressure Succeeds
 
@@ -46,7 +46,7 @@ You do not know your type from a quiz. You know your type from pressure.
 
 The quiz tells you what you identify with — which descriptions resonate with your self-image. That is story-layer data. It captures what you think you are, filtered through the very defense mechanism you are trying to identify.
 
-Pressure tells you what you DO — the behavioral sequence that fires before identification even begins. The defense that activates at 300 milliseconds, before your 800-millisecond narrative has loaded. The thing your body does that your story catches up to and explains after the fact.
+Pressure tells you what you DO — the behavioral sequence that fires before identification even begins. The defense that activates before your narrative has loaded — the exact timings vary and are not the point; the sequence is. The thing your body does that your story catches up to and explains after the fact.
 
 The quiz measures your relationship to your type description. Pressure measures your type in action. These are not the same data.
 

@@ -69,11 +69,11 @@ That is your architecture. Not who you think you are. What your nervous system a
 
 The five fields map to a temporal and functional sequence:
 
-Fields 1 and 2 are body-layer data — the raw input from the environment and the body's immediate somatic response. This is pre-verbal, pre-narrative, operating at approximately 80 milliseconds.
+Fields 1 and 2 are body-layer data — the raw input from the environment and the body's immediate somatic response. This is pre-verbal and pre-narrative; it generally precedes the story. (The millisecond figures in this series are illustrative.)
 
-Fields 3 and 4 are inertia-layer data — the grooved state-shift and the habitual behavioral output that follows. This is the nervous system running its conditioned response, operating at approximately 300 milliseconds. Not chosen. Executed.
+Fields 3 and 4 are inertia-layer data — the grooved state-shift and the habitual behavioral output that follows. This is the conditioned response running. Not chosen. Executed.
 
-Field 5 is observer-layer data — the mind's after-the-fact construction of meaning. This arrives last, at approximately 800 milliseconds, and claims it was present for the entire sequence.
+Field 5 is observer-layer data — the mind's after-the-fact construction of meaning. This arrives last and claims it was present for the entire sequence.
 
 The log trains you to read in order: body first, inertia second, observer last. Most people read in reverse — story first, then maybe feelings, never signal. The log inverts the hierarchy and restores the actual temporal sequence of your experience.
 
@@ -89,9 +89,9 @@ The logging itself is the practice. Not the analysis. Not the insight. The act o
 
 ## What Emerges After Seven Days
 
-After approximately thirty-five entries, the data speaks:
+After a week of entries, the data often speaks:
 
-Two to three trigger categories will produce eighty percent of your state shifts. You will discover that your nervous system has a surveillance system tuned to specific threat classes, and those classes are far narrower than you imagined.
+A few trigger categories will often produce most of your state shifts. You will discover that your nervous system has a surveillance system tuned to specific threat classes, and those classes are far narrower than you imagined.
 
 One body region will dominate the signal field. Throat, solar plexus, chest, jaw, gut — one of these will appear in the majority of entries. That is your primary somatic antenna, the place where your body first registers that something has changed in the field.
 

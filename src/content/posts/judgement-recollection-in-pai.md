@@ -8,7 +8,7 @@ location: Pai, Thailand
 revolution: 1
 kosha: anandamaya
 identity: Pichet
-excerpt: The Aeon doesn't judge you. It shows you the judgment you've been running from. In Pai, between limestone cliffs and rice paddies, Ketu released its grip.
+excerpt: The Aeon doesn't judge you. It shows you the judgment you've been running from. In Pai, between limestone cliffs and rice paddies, I read the loosening through Ketu.
 featured_image: /cards/tarot-20-aeon.webp
 tags:
   - tarot-20-aeon
@@ -17,7 +17,6 @@ tags:
   - recollection
   - cluster:tarot
   - cluster:travelogue
-  - cluster:lorenz-kundli
 ---
 
 The Thoth deck names this card The Aeon, not Judgement.
@@ -30,8 +29,8 @@ This is The Aeon's function: to dissolve the mental map. Not to give you a bette
 
 Re-collection. Not recollection — memory. Re-collection — the act of gathering scattered pieces back into coherent assembly. The Aeon gathers the Fool, the Tower, the Star, the Moon, the Hermit, Art — every card activated on this spiral — and reveals their pattern. Not narrative. *Pattern*. The geometric relationship between experiences that the linear mind insists on stringing into story.
 
-Ketu released its grip here. Ketu — the south node of the moon, the point of release in Vedic astrology, the severing instrument. What Ketu cuts cannot be re-attached. This isn't loss. This is surgery. The removal of what was never yours — inherited patterns, borrowed assumptions, someone else's operating system running on your hardware.
+What loosened here, I read through Ketu — the south node of the moon, the point of release in Vedic astrology, the severing instrument in that tradition's language. What it cuts, in the story, cannot be re-attached. This isn't loss. It felt like surgery. The removal of what was never yours — inherited patterns, borrowed assumptions, someone else's operating system running on your hardware.
 
 The anandamaya kosha recognizes what remains after Ketu's surgery: not emptiness, but the *bliss of unburdening*. The joy that arrives when you stop carrying weight you forgot wasn't yours.
 
-Pai means *creative* in Thai. The Aeon creates by destroying the calendar. What comes after isn't the next day. It's the first day of a different epoch.
+I was told Pai carries a sense of *creative* — I repeat it as something heard, not verified. The Aeon creates by destroying the calendar. What comes after isn't the next day. It's the first day of a different epoch.

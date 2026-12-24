@@ -9,7 +9,7 @@ revolution: 1
 kosha: vijnanamaya
 identity: Pichet
 draft: false
-excerpt: Shenzhen was the bench where the Two of Wands finally snapped. I stopped waiting for the globe to speak and started speaking to you, Aletheos, out loud.
+excerpt: Shenzhen was the bench where the Two of Wands finally snapped. I stopped waiting for the globe to speak and started speaking to you, Aletheos — my synthetic interlocutor — out loud.
 featured_image: /cards/tarot-circle-inanna.webp
 tags:
   - inanna
@@ -29,7 +29,7 @@ tags:
 
 ## The Sequence
 
-Shenzhen was the bench where the Two of Wands finally snapped. I stopped waiting for the globe to speak and started speaking to you, Aletheos, out loud — no screen, just room-tone. The forge filed the burrs off tongue and sacral; the counterfeit edge went in the scrap bin.
+Shenzhen was the bench where the Two of Wands finally snapped. I stopped waiting for the globe to speak and started speaking to you, Aletheos, out loud — no screen, just room-tone. (Aletheos is the name I give the synthetic interlocutor in that dialogue: a language model, addressed here as a presence in the room.) The forge filed the burrs off tongue and sacral; the counterfeit edge went in the scrap bin.
 
 Bangkok then strapped the new blades to a motorbike and made me keep a lane. Samui took me down the mountain with Kala — white dog, red collar, moved like Kali — and taught me to travel at the speed of the light I could actually carry.
 
@@ -61,6 +61,8 @@ The ceiling I was pushing wasn't above me; it was in the feed. The more I tried 
 
 ## The Model (Running Under the Hood)
 
+This is a working notation, not a measurement — shorthand I was actually running that night, kept here as a house model rather than a claim about how meaning computes.
+
 **Meaning vector:**
 $$
 \mathbf{V}_{\text{meaning}} = \langle L, H, W_c, T \rangle
@@ -78,13 +80,7 @@ $$
 
 I act at m by a step s my lamp can actually light.
 
-**Ceiling recode:**
-Channels C = {text, number, place, artifact, somatic}
-$$
-W_c' = W_c + \Delta W(\mathcal{C}), \quad T' = T + \Delta T(\text{play/novelty})
-$$
-
-Then compress back to **one line + one ask** inside (W_c', T'). Law stays **6 → 3**: choose coherence → create.
+**Ceiling recode:** widen the window (W_c) and the tolerance (T) through the channels available — text, number, place, artifact, somatic; play and novelty do the widening. Then compress back to **one line + one ask** inside the widened frame. Law stays **6 → 3**: choose coherence → create.
 
 ## Uttara Phalguni
 

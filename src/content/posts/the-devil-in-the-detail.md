@@ -34,7 +34,7 @@ related_posts:
   - root-access-to-reality
 hero:
   eyebrow: Compulsion Architecture
-  subtitle: The Devil does not tempt you. The Devil administers a reward schedule that rewrites your executive function from the bottom up.
+  subtitle: The Devil does not tempt you. Read structurally, the Devil administers a reward schedule that can capture executive function from the bottom up.
   variant: image
 prompts:
   card_image: "The Devil (XV) sits on a throne made of dopamine receptor diagrams. The two chained figures are not human — they are the before and after states of the same person, chained to a smartphone and a substance respectively. The chains are made of glowing habit-loop icons (trigger-routine-reward). Dark crimson, industrial grey, toxic green."
@@ -63,7 +63,7 @@ The Devil card shows two figures in chains. Their necks are free. They could rem
 
 I watched this happen in my own annamaya kosha. The B-flat chime was not just a sound. It was a signature. The phone became an extension of my proprioceptive field. When it was not in my hand, I felt a phantom weight, a missing limb. The compulsion was not a behavior. It was an identity layer. The witness could see the loop, but the body could not imagine a self without the loop. The cost was not the hours lost. The cost was the foreclosure of alternative self-models.
 
-This is the fractal operation. The same architecture scales from the synapse to the relationship. In the interpersonal field, the same variable ratio schedule operates in the anxious attachment pattern: the text that may or may not arrive, the reply that may or may not come. The partner becomes the notification. The relationship becomes the slot machine. At the systemic scale, the same architecture operates in the attention economy, where the platform administers the reward schedule and the user becomes the chain. At the cosmic scale, the detail is the bindu: the point of concentration where the stimulus and response have collapsed into a singularity. The bindu is not a metaphor. It is a point of gravitational collapse, where the mass of repetition has bent the space of choice until there is no exit velocity.
+This is the fractal operation. The same architecture scales from the synapse to the relationship. In the interpersonal field, the same variable ratio schedule operates in the anxious attachment pattern: the text that may or may not arrive, the reply that may or may not come. The partner becomes the notification. The relationship becomes the slot machine. At the systemic scale, the same architecture operates in the attention economy, where the platform administers the reward schedule and the user becomes the chain. At the cosmic scale, the detail can be pictured as the bindu: a point of concentration where stimulus and response feel collapsed into one. "Gravitational collapse" and "exit velocity" are analogy here — repetition narrows the felt space of choice; it does not bend space.
 
 ## Specificity as Leverage
 
@@ -71,7 +71,7 @@ The detail that binds is also the detail that can be isolated. The B-flat chime 
 
 I found the handle by accident. I changed the notification sound to a different tone, a C-sharp, 0.5 seconds, rising. The loop broke. Not because the new sound was better, but because the prediction was wrong. The RPE signal could not match the old pattern. The synaptic weight was not erased; it was bypassed. The fracture remained, a ghost circuit waiting for the old chime to return. The witness could now render a verdict before the body acted.
 
-This is the principle of pratyahara: not sense withdrawal, but sense specificity. The yogic tradition does not say "stop sensing." It says "direct the attention to a single point." The single point is the detail. The detail is the prison, and the detail is the key.
+I read this beside pratyāhāra. The tradition does mean withdrawal of the senses from their objects; my addition is sense specificity — directing attention to a single named point. The two should not be conflated. The single point is the detail. The detail is the prison, and the detail is the key.
 
 The same principle scales. In addiction medicine, the protocol of "urge surfing" — observing the specific somatic signature of a craving without acting — works because it isolates the detail. The craving is not a general urge. It is a specific warmth in the palms, a specific tension in the jaw, a specific time of day. When the detail is named, the loop loses its generality. When the loop loses its generality, it loses its power.
 

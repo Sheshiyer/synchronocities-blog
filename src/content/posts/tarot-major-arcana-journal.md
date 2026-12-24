@@ -77,7 +77,7 @@ At the interpersonal scale, the cards are relational dynamics. The Lovers is not
 
 At the systemic scale, the deck reproduces cultural patterns. The Emperor encodes patriarchal hierarchy. The Hierophant encodes institutional transmission. The Priestess encodes the exclusion of the intuitive from official record. The tarot is not outside culture; it is a mirror that has been polished for centuries. To read it systemically is to see which positions the culture rewards and which it suppresses.
 
-At the cosmic scale, the 22 cards form a universal grammar. The Fool is not the beginning of something else; it is the entire spiral in seed form. The Universe is not the end; it is the spiral having returned to its origin at a higher octave. Every position contains every other position in latency. The Tower is in the Fool as potential demolition. The Star is in the Tower as latent reorientation.
+At the cosmic scale — the scale of the house grammar, not of the cosmos surveyed — the 22 cards are read as a universal grammar. The Fool is the entire spiral in seed form; the Universe, the spiral returned to its origin at a higher octave; every position contains every other in latency: the Tower in the Fool as potential demolition, the Star in the Tower as latent reorientation. A way of reading, kept distinct from a claim about the world.
 
 ## Shadow metabolization
 

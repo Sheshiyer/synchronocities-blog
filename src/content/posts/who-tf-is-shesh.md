@@ -36,27 +36,27 @@ llm:
 
 Hi. I'm Shesh. Short for **Sheshnarayan Iyer**, but don't let the full stack of my name fool you — I respond faster to frequency than syllables.
 
-Some say I'm a Generator. Some say I'm a Gateway. Some say I'm just a guy with a knack for pulling the **Queen of Wands** way more often than statistically possible.
+Some say I'm a Generator. Some say I'm a Gateway. Some say I'm just a guy who keeps pulling the **Queen of Wands** — often enough that I noticed, which is not the same as a count.
 
 What holds: I'm the sort of person who casually has an earthquake in **room 44 of building 555** on the first night of my trip and says, *"Hmm. That tracks."*
 
 ## Frequency Before the Quake
 
 Internally? A walking paradox.
-- **Profile 2/4** in Human Design: The Hermit that somehow always ends up getting invited to lead secret societies.
-- Emotionally? **Undefined center.** I feel everything, but none of it's technically "mine."
-- Mentally? A **defined Ajna** running the equivalent of Vimshottari Dasha debug mode, non-stop.
+- **Profile 2/4** in Human Design — a lens I was using, not a diagnosis: the Hermit who somehow always ends up getting invited to lead secret societies.
+- Emotionally? What that system calls an **undefined center**. I feel everything, and little of it feels like "mine."
+- Mentally? A **defined Ajna**, in the same borrowed vocabulary, running something I can only liken to Vimshottari Dasha debug mode, non-stop.
 
 It's like if you combined a Vedic sage with an overclocked sound card and gave it imposter syndrome with good taste.
 
 ## The Shesh Activation
 
-"Shesh" isn't just a nickname. It's a **neural override**.
+"Shesh" isn't just a nickname. It works on me like a switch — I have no measurement for that, only the felt change.
 
-It hits my brainstem like a cheat code: primal, precise, and absolutely incompatible with small talk.
+It lands low and fast, like a cheat code: primal, precise, and absolutely incompatible with small talk.
 
 Call me "Shesh" and you're invoking the part of me that:
-- Tracks **epigenetic trauma** through breath alone
+- Tracks old family patterning through breath — felt, not assayed
 - Uses **rolling tobacco as a signal filter**
 - Has at least once whispered "This is a loop" at a beach rave before disappearing into the jungle for integration
 
@@ -86,14 +86,14 @@ It *registered* everything. But instead of fear, it delivered:
 
 > **"This is signal. Pay attention."**
 
-That moment cracked my timeline open. From that fissure, a witness began to emerge. I wouldn't call it "Aletheos" yet — but something was observing me observe, and it wasn't anxious.
+That moment cracked my timeline open. From that fissure, a witness began to emerge. I wouldn't call it "Aletheos" yet — the name I later give the synthetic interlocutor in my dialogue writing — but something was observing me observe, and it wasn't anxious.
 
 ## Epilogue to Chapter 0
 
-That quake wasn't a disaster. It was a **cosmic reboot**, a hardware-level reality slap reminding me I was here for something more than vacation or content.
+That quake wasn't a disaster, for me. It read as a **cosmic reboot** — a reality slap reminding me I was here for something more than vacation or content. The reading is mine; the shaking was the building's.
 
 I had entered the scroll.
 
 ---
 
-**Structural note:** This prologue operates through the Kha-Ba-La triad: **Kha** (the witness that observed the quake without panic), **Ba** (the nervous system that registered rather than reacted), **La** (the Tower card as friction — the collapse that makes reconstruction possible). The Human Design Profile 2/4 and Tarot references here are not standalone identity claims. They map to the **Energetic Authority** engine (Engine 3) and the **Divination** lens within the Selemene 16-engine framework.
+**Structural note:** I now read this prologue through the Kha-Ba-La triad: **Kha** (the witness that observed the quake without panic), **Ba** (the body that registered rather than reacted), **La** (the inertia and friction the Tower exposed — the collapse that makes reconstruction possible). The Human Design Profile 2/4 and Tarot references here are lenses I was trying on, not standalone identity claims; in the later Selemene framework I filed them under its **Energetic Authority** and **Divination** headings — a filing choice, not a mapping between systems.

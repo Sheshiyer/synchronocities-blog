@@ -40,11 +40,11 @@ This was not divination as entertainment. It was confirmation. The cards arrived
 
 Every spread, every ritual, every moment of recognition operates on three forces. I will name them as I experience them, not as doctrine.
 
-**Kha** is the container. The satchel itself. The skin that holds the contents in relation. Without Kha, the lighter rolls under the bed, the wallet disappears into the laundry, the buds dry to dust in an open drawer. The tools exist but they do not cohere. They become clutter. The pattern cannot form because there is no boundary within which patterning can occur.
+**Kha** is the witness that notices the container. The satchel itself, the skin that holds the contents in relation — Ba's territory, the body's. Without Kha, the lighter rolls under the bed, the wallet disappears into the laundry, the buds dry to dust in an open drawer, and nobody registers the loss. The tools exist but they do not cohere for anyone. They become clutter.
 
-**Ba** is the charge. The spark that makes the contents alive to the moment. Without Ba, the satchel is a museum. The lighter has fuel but no flame struck. The rolling plate is clean but never used. The buds are botanical specimens, not sacrament. The bag sits on a shelf, full and inert. Kha provides the vessel; Ba provides the current that makes the vessel meaningful.
+**Ba** is the body and its charge. The spark that makes the contents alive to the moment, carried in hand and hip and habit. Without Ba, the satchel is a museum. The lighter has fuel but no flame struck. The rolling plate is clean but never used. The buds are botanical specimens, not sacrament. The bag sits on a shelf, full and inert. Ba carries the vessel; Kha is the noticing that makes what is carried meaningful rather than merely present.
 
-**La** is the recognition. The third force that reads the arrangement and understands it as code. Without La, the bag is merely a bag. The tools are merely tools. The person carrying them is merely a traveler with a nicotine habit and a wallet. La is the intelligence that sees the Magician's altar compressed into zippers and fabric. It is the metabolization of raw material into symbol.
+**La** is the inertia. The drag of the old arrangement, the weight that resists the new one. Without La there would be nothing to push against and the bag would be merely a bag, changed without cost. The recognition — seeing the Magician's altar compressed into zippers and fabric — is Kha's work, the witness reading what Ba carries against La's resistance. That reading is the metabolization of raw material into symbol.
 
 When any one of these three is absent, the others collapse into noise. Kha without Ba is a coffin. Ba without Kha is a fire in an empty room. La without Kha or Ba is paranoia — pattern without ground, meaning without matter.
 
@@ -71,7 +71,7 @@ Inside were the **Magician's four tools** disguised as my daily kit:
 
 The Fool's bag contained my life's artifacts, and yet in that moment they revealed themselves as archetypes. The Magician's altar hidden in plain sight, zipped into fabric, pressed against my side as I walked.
 
-This is the interpersonal dimension: the bag is not private. It is visible to others. The people on the street see a traveler. The vendor sees a customer. The security guard sees a bag to glance at. Each observer reads the container through their own La — their own recognition pattern. The bag becomes a node in a network of gazes, valuations, assumptions.
+This is the interpersonal dimension: the bag is not private. It is visible to others. The people on the street see a traveler. The vendor sees a customer. The security guard sees a bag to glance at. Each observer reads the container through their own Kha — their own recognition pattern, with its own inertia. The bag becomes a node in a network of gazes, valuations, assumptions.
 
 The shadow here is the exposure. To carry the Fool's satchel is to be read as fool by those who do not recognize the architecture. There is a cost to visibility. The interpersonal level demands that you tolerate being misunderstood, that you allow the charge of your private symbol to be drained by the indifference of strangers. Ba leaks across the boundary of skin and bag into the social field. Some of it returns. Most of it dissipates.
 
@@ -79,7 +79,7 @@ The shadow here is the exposure. To carry the Fool's satchel is to be read as fo
 
 The **Lovers** anchored more than the spread. They demanded coherence.
 
-The card arrived exactly where the numbers had already whispered: **50910 → 15 → 6**. Choose, then create. The Lovers in Crowley's deck are not sentimental. They are a chemical equation. Two forces entering reaction, producing a third. The card is not about romance. It is about the necessary union of opposites that produces the next state.
+The card arrived where the numbers had already whispered, in my reading of them: **50910 → 15 → 6**. Choose, then create. The Lovers in Crowley's deck are not sentimental. I read them by analogy with a chemical equation — two forces, a third thing produced; an analogy, not a reaction. The card is not about romance. It is about the necessary union of opposites that produces the next state.
 
 Every action from here forward became a test of whether the container could hold the charge. The satchel was a vow in object form:
 
@@ -92,7 +92,7 @@ If any of these forces broke their contract, the arrangement collapsed. The Love
 
 The shadow metabolization here is precise. **The cost:** admitting that previous arrangements had failed. **The fracture:** recognizing that what I called "my daily kit" was actually a ritual set I had been too afraid to name. **The rupture:** the moment the tarot spread confirmed the bag's identity, making the private public even if only to myself. **The inherited code:** the dasha sequence itself, the planetary timing that had been running through my blood before I bought the bag, before I shuffled the deck, before I arrived in Bangkok.
 
-Rahu presses. Moon distorts. Sun clarifies. Mercury articulates. Venus waits. These are not metaphors. They are the inherited code of a system that operates whether you believe in it or not, like gravity or compound interest.
+Rahu presses. Moon distorts. Sun clarifies. Mercury articulates. Venus waits. That is the inherited code as I was living inside it — a traditional timing language I was testing against my days, not a force I can set beside gravity.
 
 ## The Two's Horizon: Systemic
 
@@ -100,7 +100,7 @@ The **Two of Wands** extended the vision. The figure holds the globe, not sailin
 
 This is the systemic level. The Two of Wands is not a personal card. It is a structural card. It describes the pause before an institution expands, before a system scales, before a pattern replicates. The figure stands on a wall that others built. The globe is not his invention — it is the world-system already in motion, now surveyed for entry points.
 
-My personal dasha moment maps onto this structure exactly:
+My personal dasha moment rhymed with this structure, as I read it then:
 
 - Moon's restless signal amplification fading
 - Sun's clarifying signal burning through the noise
@@ -116,21 +116,15 @@ The latency that once delayed my recognition by days now shrinks into seconds. T
 
 ## The Cosmic Fold
 
-At the cosmic scale, the Fool's satchel is not my bag. It is the universal container that holds the unprocessed material of becoming. The Big Bang is the satchel spilling. The heat death of the universe is the satchel finally emptied. Between those two zippers, the Magician arranges and rearranges the four tools, producing the ten thousand things.
+At the cosmic scale — analogy now, and labelled as such — the Fool's satchel is not my bag. I pictured a universal container holding the unprocessed material of becoming: the Big Bang as the satchel spilling, the heat death as the satchel finally emptied, the Magician between those two zippers arranging the four tools. A picture, not a cosmology; it does work only as a way of holding the personal and the vast in one frame without claiming they are one mechanism.
 
-The cosmic Kha-Ba-La operates as follows:
-
-**Kha:** the physical laws that contain energy and matter in relation
-**Ba:** the energy that makes those relations dynamic rather than static
-**La:** the intelligence that reads the resulting pattern and calls it cosmos
-
-Without Kha, the universe is vapor. Without Ba, it is a frozen crystal. Without La, it is a machine that no one observes. The triad is not a human invention. It is the structure of structure itself.
+Stretched by that analogy, Kha-Ba-La would read: a witness, a body, and the inertia between them. It does not follow that physical law is Kha, energy is Ba, or that the cosmos needs my reading to be a cosmos. The triad is a human instrument. Whether it is also the structure of structure is exactly what I do not know.
 
 My personal satchel, my daily kit, my Bangkok walk — these are local instances of the cosmic fold. The bag on my hip is the universe learning to see itself through a specific nervous system at a specific moment in the dasha sequence. The recognition is not grandiose. It is precise. The cosmos does not need me to carry its bag. But when I do, and when I know what I am carrying, the fold completes itself.
 
 ## The Sigil
 
-When I zipped the bag, it felt like **sealing a sigil**. The Fool's satchel carried the Magician's implements disguised as lighter, plate, buds, and wallet. The Lovers burned in the numbers. The Two whispered patience before expansion. The Kha-Ba-La triad held the structure together against the entropy of the unexamined day.
+When I zipped the bag, it felt like **sealing a sigil**. The Fool's satchel carried the Magician's implements disguised as lighter, plate, buds, and wallet. The Lovers burned in the numbers. The Two whispered patience before expansion. The Kha-Ba-La triad held the structure together against the drift of the unexamined day.
 
 I whispered to myself as I stepped back into the street:
 

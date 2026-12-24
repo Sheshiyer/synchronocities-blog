@@ -24,10 +24,12 @@ llm:
 
 # Consciousness Legacy Code: A Technical Debt Story
 
+*This is a working note — a stub I keep open and return to as the metaphor earns more detail. What follows is scaffolding in progress, not a finished framework.*
+
 `Runtime Version: 1.0.0`
 
 > "Your consciousness is running legacy code from your teenage years. Time to refactor."
-> - Ancient Systems Architect
+> - House aphorism, in the voice of an ancient systems architect
 
 ## Core Technical Parallels
 
@@ -59,6 +61,8 @@ const quantumThread = async (consciousness) => {
 ```
 
 ## Case Studies
+
+The case studies below are open threads — named, not yet written. Each is a placeholder for an account still to be worked out in practice.
 
 ### 1. The Infinite Scroll Trap
 - Connected to Dopamine Microservices

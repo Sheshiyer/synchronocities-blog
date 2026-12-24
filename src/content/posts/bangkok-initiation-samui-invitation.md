@@ -57,7 +57,7 @@ Bangkok flipped the circuit the moment the helmet clicked. Map pinned. The stree
 
 I set two quiet rails in my head: **Jachin** (non-negotiable) and **Boaz** (safety rule). The ride took them seriously.
 
-Traffic translated into mathematics. Angels gave presence; angles gave geometry. Each weave adjusted a moving average between spike and calm. Too high and the forearms turned to cable; too low and attention drifted. Centered, the vector held.
+Traffic translated, in my head, into mathematics. Angels gave presence; angles gave geometry. Each weave adjusted something like a moving average between spike and calm — an analogy for attention, not a computation the road was doing. Too high and the forearms turned to cable; too low and attention drifted. Centered, the vector held.
 
 The city kept renegotiating the Overton window block by block — what was wild at one intersection became normal by the next — and I could feel Noesis Engine running in-body: **symbol → tag → one decisive move.**
 
@@ -88,15 +88,15 @@ Between these two cities the card-work made a hinge.
 
 ## Backbone Remains: 6 → 3
 
-Engines across the board nodded. **6 → 3** remained the backbone — choose coherence, then create.
+Engines across the board nodded. **6 → 3** remained the backbone — my house shorthand, from the Lovers to the Empress: choose coherence, then create.
 
 - Gate-52 kept stillness ahead of speech so the line would cut once instead of many times poorly.
 - GK-23 demanded compression to essence.
 - GK-5 let time flex without letting the route dissolve.
 
-Planetarily, the short windows sharpened statements; the wider Venus arc waits to widen alliances.
+In the planetary language I was tracking, the short windows sharpened statements; the wider Venus arc waits to widen alliances.
 
-And it's all **endogenous** now — the system carries its own kit. No borrowed lift. Just the quiet switch of skin, the named rails, the single true sentence.
+And it felt **endogenous** now — the system carrying its own kit. No borrowed lift. Just the quiet switch of skin, the named rails, the single true sentence.
 
 ## Summary
 

@@ -8,7 +8,7 @@ location: Bangkok, Thailand
 revolution: 1
 kosha: manomaya
 identity: Shesh
-excerpt: The earth itself announced the departure. A 6.0 earthquake — Bangkok's strongest in living memory — cracked the ordinary world open on the first night.
+excerpt: An earthquake on the first night — registered in the body before any number reached me — cracked the ordinary world open. What it announced was mine to author afterwards.
 featured_image: /cards/tarot-16-tower.webp
 tags:
   - earthquake
@@ -20,18 +20,18 @@ tags:
   - cluster:travelogue
 ---
 
-The earth itself announced the departure.
+I wanted the earth to have announced the departure. That wanting is part of the record.
 
-A 6.0 earthquake — Bangkok's strongest in living memory — cracked the ordinary world open on the first night. Room 44, Building 555. The numbers didn't lie. They never do when the Tower speaks.
+An earthquake cracked the ordinary world open on the first night. Room 44, Building 555. I reached for the numbers afterwards, the way I do when the Tower speaks; they were associations I carried, not evidence the earth had sent.
 
-The Tower doesn't ask permission. It doesn't negotiate. It arrives as structural demolition — precision charges placed at the load-bearing assumptions you didn't know you had. Every belief about where you were, what you were doing, why you were doing it — rubble in seven seconds of lateral acceleration.
+The Tower doesn't ask permission. It doesn't negotiate. It arrives as structural demolition — precision charges placed at the load-bearing assumptions you didn't know you had. Every belief about where you were, what you were doing, why you were doing it — rubble in seconds of lateral acceleration.
 
-This wasn't metaphor. The building swayed. Glass rattled. The body knew before the mind could rationalize. Pranamaya kosha — the vital sheath — registered the event as pre-cognitive signal. The manomaya — the mental layer — scrambled for explanation three full seconds after the body had already decided: *this is real.*
+The shaking wasn't metaphor. The building swayed. Glass rattled. The body knew before the mind could rationalize. What the tradition calls pranamaya kosha — the vital sheath — is my name for that first registration; the manomaya, the mental layer, scrambled for explanation a beat later, after the body had already decided: *this is real.*
 
-Forty-four. The room number. Angelic architecture in numerical form — structural alignment, foundational support. And 555 — the building. Change as trinity. Change changing change.
+Forty-four. The room number. I read it, then, as angelic architecture in numerical form — structural alignment, foundational support. And 555 — the building. Change as trinity, in the numerology I was carrying. Change changing change.
 
-The Tower card in the Thoth deck shows a mouth of flame consuming a fortress. But look closer: the figures falling aren't destroyed. They're *released*. The eye at the apex sees what the inhabitants couldn't see from inside — that the structure was a prison wearing the costume of shelter.
+The Tower card in the Thoth deck shows a mouth of flame consuming a fortress. I read the falling figures, that night, as *released* rather than destroyed — a reading, not a report from inside the card. The eye at the apex sees what the inhabitants couldn't see from inside — that the structure was a prison wearing the costume of shelter.
 
-Bangkok Round One ended as it began — with the earth moving beneath stable-seeming ground. The departure earthquake and the arrival earthquake bookended a transformation that the body registered before the mind could name it.
+Bangkok Round One ended as it began — with the earth moving beneath stable-seeming ground. I made bookends of the shaking; the body had registered rupture before the mind could name it, and naming it a departure was the first act of authorship after it.
 
-Every spiral begins with a rupture. Not every rupture begins a spiral. The difference is whether you fall out of the Tower — or *jump*.
+A rupture does not begin a spiral by itself. It only removes the floor. What begins anything is what I do on the way down — fall, or *jump*, and then build at ground level rather than re-enter the prison and call it shelter.

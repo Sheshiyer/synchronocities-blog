@@ -145,4 +145,4 @@ The work is therefore neither dissolution nor obedience. It is cartography with 
 
 *Self-Consciousness as Technology. Body as Medium. Breath as Interface.*
 
-@witnessalchemst · [tryambakam.space](https://tryambakam.space)
+@witnessalchemist · [tryambakam.space](https://tryambakam.space)

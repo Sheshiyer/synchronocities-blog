@@ -39,7 +39,7 @@ Both showed burrs. I asked for AppleCare for archetypes; the city ran diagnostic
 
 ## Clarification of Means
 
-There was no Fool's satchel. The non-dilational state I'd chased by leaning on exogenous lifts (anandamide-like shortcuts) gave way to a cleaner circuit. Shenzhen walks — footfall + heat + humidity + gaze discipline — released endogenous cannabinoids already stored. A vault opened in my own system, the one my ancestors never got to finish.
+There was no Fool's satchel. The non-dilational state I'd chased by leaning on exogenous lifts (anandamide-like shortcuts) gave way to a cleaner circuit. Shenzhen walks — footfall + heat + humidity + gaze discipline — left me feeling as if something stored had released. A vault opened in my own system — that is how it felt, not a measurement of what my ancestors left unfinished.
 
 The city didn't hand me tools; it unlocked the ones inside.
 - Gait became metronome.
@@ -53,7 +53,7 @@ I thought of Ichigo in the royal forge: admit the false blade, request the true 
 
 ## Result
 
-- **Tongue** now speaks in compressed truth (Gate-52 pause → one line).
+- **Tongue** now speaks in compressed truth (a Gate-52 pause, in the Human Design label I was borrowing → one line).
 - **Sacral** now commits only on clear ignition (sacral yes / no).
 - **Latency fell.** Noesis Engine runs in-body: signal → tag → act.
 
