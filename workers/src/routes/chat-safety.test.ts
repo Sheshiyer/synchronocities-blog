@@ -6,7 +6,15 @@
  */
 
 import { test, expect } from 'bun:test';
-import { parseSafetyVerdict, inIsolateRateLimitAllow } from './chat';
+import { parseSafeguardVerdict, parseSafetyVerdict, inIsolateRateLimitAllow } from './chat';
+
+test('parseSafeguardVerdict requires the documented numeric violation field', () => {
+  expect(parseSafeguardVerdict('{"violation":0}')).toBe('safe');
+  expect(parseSafeguardVerdict('{ "violation": 1 }')).toBe('unsafe');
+  expect(parseSafeguardVerdict('{"violation":"0"}')).toBe('unknown');
+  expect(parseSafeguardVerdict('This looks safe to me.')).toBe('unknown');
+  expect(parseSafeguardVerdict('')).toBe('unknown');
+});
 
 test('parseSafetyVerdict: canonical nemoguard JSON, safe', () => {
   expect(parseSafetyVerdict('{"User Safety": "safe"}')).toBe('safe');

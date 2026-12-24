@@ -30,6 +30,8 @@
 export interface NimConfig {
   NIM_BASE_URL: string;
   NVIDIA_API_KEY: string;
+  PHLOEM_BASE_URL?: string;
+  PHLOEM_API_KEY?: string;
 
   // ── Embedding-provider override ───────────────────────────────────────────
   // Embeddings can be routed to a DIFFERENT OpenAI-compatible provider than
@@ -63,13 +65,17 @@ export interface NimConfig {
 }
 
 /**
- * Resolve which upstream a given surface talks to. Embeddings may be pointed at
- * a separate provider; everything else stays on NIM.
+ * Use the dedicated Phloem credential when the gateway is configured.
+ * Older environments can still use the per-surface providers or NIM.
  */
 function upstreamFor(
   config: NimConfig,
   kind: 'embed' | 'rerank' | 'nim',
 ): { baseUrl: string; apiKey: string } {
+  if (config.PHLOEM_BASE_URL) {
+    if (!config.PHLOEM_API_KEY) throw new Error('PHLOEM_API_KEY is required for Phloem inference');
+    return { baseUrl: config.PHLOEM_BASE_URL, apiKey: config.PHLOEM_API_KEY };
+  }
   if (kind === 'embed' && config.EMBED_BASE_URL) {
     return {
       baseUrl: config.EMBED_BASE_URL,
@@ -184,6 +190,7 @@ export interface ChatOptions {
   top_p?: number;
   /** Force JSON output when the model supports response_format. */
   response_format?: { type: 'json_object' };
+  tool_choice?: 'none';
   /**
    * Route this call to a non-NIM provider. 'rerank' is used by rerank() and by
    * the cluster-label surface, whose NIM model went unreachable.
@@ -215,6 +222,7 @@ export async function chat(config: NimConfig, opts: ChatOptions): Promise<string
     stream: false,
   };
   if (opts.response_format) body.response_format = opts.response_format;
+  if (opts.tool_choice) body.tool_choice = opts.tool_choice;
 
   const res = await nimFetch<ChatResponse>(config, {
     path: '/chat/completions',
@@ -337,11 +345,12 @@ export async function chatStream(
   config: NimConfig,
   opts: Omit<ChatOptions, 'response_format'>,
 ): Promise<ReadableStream<string>> {
-  const url = `${config.NIM_BASE_URL}/chat/completions`;
+  const { baseUrl, apiKey } = upstreamFor(config, opts.upstream ?? 'nim');
+  const url = `${baseUrl}/chat/completions`;
   const res = await fetch(url, {
     method: 'POST',
     headers: {
-      Authorization: `Bearer ${config.NVIDIA_API_KEY}`,
+      Authorization: `Bearer ${apiKey}`,
       'Content-Type': 'application/json',
       Accept: 'text/event-stream',
     },
@@ -412,27 +421,13 @@ export interface RerankResult {
   passage: string;
 }
 
-const RERANK_PROMPT_TEMPLATE = (query: string, numberedPassages: string, n: number) =>
-  `Rank these ${n} passages by relevance to the query. Use a 0-10 scale.
-
-You MUST spread the scores — the most relevant gets the HIGHEST score, the least relevant gets the LOWEST. Avoid giving every passage the same score. If a passage is clearly off-topic, score it 0-2. If it's somewhat related, score it 3-5. If it's directly relevant, score it 6-8. Only the single best passage should get 9-10.
-
-Query: ${query}
-
-Passages:
-${numberedPassages}
-
-Output: ${n} comma-separated integers in passage order. Nothing else.
-
-Example for 3 passages where passage 1 is most relevant: 3,9,1
-
-Your scores:`;
+const rerankInstructions = (count: number) =>
+  `Rate the numbered passages by relevance to the query, from 0 to 10. Score off-topic passages 0–2, somewhat related passages 3–5, and directly relevant passages 6–8. Give the best passage 9–10. Do not call tools. Return exactly ${count} comma-separated integers in passage order.`;
 
 /**
  * LLM-as-judge reranking. Sends query + numbered passages to a chat model
  * with a structured-output prompt, parses scores, returns passages sorted
- * by score descending. Designed to use a cheap model (nemotron-mini-4b-instruct
- * is the default in wrangler.toml) since this runs on every search/RAG call.
+ * by score descending. Uses the configured instruction model for search and chat.
  *
  * Failure mode: if scoring fails or returns unparseable output, all passages
  * get equal score (5) — the surface degrades to "no rerank applied" rather
@@ -446,14 +441,16 @@ export async function rerank(config: NimConfig, opts: RerankOptions): Promise<Re
     .map((p, i) => `[${i}] ${p.replace(/\s+/g, ' ').slice(0, truncate)}`)
     .join('\n\n');
 
-  const prompt = RERANK_PROMPT_TEMPLATE(opts.query, numbered, opts.passages.length);
-
   let scores: number[];
   try {
     const raw = await chat(config, {
       model: opts.model,
-      messages: [{ role: 'user', content: prompt }],
-      max_tokens: 64 + opts.passages.length * 4,
+      messages: [
+        { role: 'system', content: rerankInstructions(opts.passages.length) },
+        { role: 'user', content: `Query: ${opts.query}\n\nPassages:\n${numbered}` },
+      ],
+      ...(config.PHLOEM_BASE_URL ? { tool_choice: 'none' as const } : {}),
+      max_tokens: 96 + opts.passages.length * 4,
       temperature: 0,
       upstream: 'rerank',
       rateLimiter: opts.rateLimiter,

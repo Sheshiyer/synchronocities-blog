@@ -55,6 +55,12 @@ export interface IndexBatchResponse {
   ms: number;
 }
 
+export const PUBLIC_BLOG_FILTER = { source_type: 'blog' } as const;
+
+export function isPublicBlogMatch(match: Pick<VectorizeMatch, 'id' | 'metadata'>): boolean {
+  return match.metadata?.source_type === PUBLIC_BLOG_FILTER.source_type && !match.id.startsWith('vault:');
+}
+
 /**
  * Build the text that gets embedded for a given post. Combines title,
  * excerpt, and a body window. Sized to stay within the e5 family's

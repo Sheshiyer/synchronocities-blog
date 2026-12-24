@@ -32,6 +32,9 @@ export interface Env {
   // fails CLOSED (500 server_misconfigured) when unset.
   ADMIN_API_KEY?: string;
 
+  PHLOEM_BASE_URL?: string;
+  PHLOEM_API_KEY?: string;
+
   // Vars (from wrangler.toml [vars])
   NIM_BASE_URL: string;
   NIM_EMBED_MODEL: string;

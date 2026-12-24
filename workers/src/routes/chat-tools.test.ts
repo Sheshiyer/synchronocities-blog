@@ -20,8 +20,10 @@ import type { Env } from '../index';
 const EMB_VEC = new Array(1024).fill(0.01);
 
 const KNN_MATCHES = [
-  { id: 'post-a', score: 0.9, metadata: { title: 'Post A', excerpt: 'Excerpt about inner fire.' } },
-  { id: 'post-b', score: 0.8, metadata: { title: 'Post B', excerpt: 'Excerpt about cavities.' } },
+  { id: 'post-a', score: 0.9, metadata: { source_type: 'blog', title: 'Post A', excerpt: 'Excerpt about inner fire.' } },
+  { id: 'post-b', score: 0.8, metadata: { source_type: 'blog', title: 'Post B', excerpt: 'Excerpt about cavities.' } },
+  { id: 'vault:fixture', score: 0.99, metadata: { source_type: 'resource', title: 'Private vault fixture' } },
+  { id: 'unclassified', score: 0.98, metadata: { title: 'Unclassified fixture' } },
 ];
 
 function makeEnv(chatTools: string | undefined): Env {
@@ -41,7 +43,10 @@ function makeEnv(chatTools: string | undefined): Env {
       put: async (k: string, v: string) => void kvStore.set(k, v),
     } as unknown as KVNamespace,
     CORPUS_INDEX: {
-      query: async () => ({ matches: KNN_MATCHES, count: KNN_MATCHES.length }),
+      query: async (_vector: number[], options: VectorizeQueryOptions) => {
+        expect(options.filter).toEqual({ source_type: 'blog' });
+        return { matches: KNN_MATCHES, count: KNN_MATCHES.length };
+      },
       getByIds: async (ids: string[]) =>
         ids.map((id) => ({ id, values: EMB_VEC, metadata: { title: `Title ${id}` } })),
     } as unknown as VectorizeIndex,
@@ -78,6 +83,7 @@ interface ToolCallSpec {
 let planningResponses: Array<{ content: string | null; tool_calls?: ToolCallSpec[] }> = [];
 let planningRequests: Array<Record<string, unknown>> = [];
 let streamRequests: Array<{ messages: Array<{ role: string; content: string }> }> = [];
+let safeguardReply = '';
 
 function completion(content: string | null, toolCalls?: ToolCallSpec[]) {
   return {
@@ -122,6 +128,7 @@ beforeEach(() => {
   planningResponses = [];
   planningRequests = [];
   streamRequests = [];
+  safeguardReply = '';
 
   globalThis.fetch = (async (input: RequestInfo | URL, init?: RequestInit): Promise<Response> => {
     const url = String(input);
@@ -147,6 +154,9 @@ beforeEach(() => {
       // Safety check
       if (body.model === 'safety-model') {
         return jsonRes(completion('{"User Safety": "safe"}'));
+      }
+      if (body.model === 'safeguard-model') {
+        return jsonRes(completion(safeguardReply));
       }
       // Rerank (LLM-as-judge): passage 0 best, passage 1 worst
       if (body.model === 'rerank-model') {
@@ -178,6 +188,24 @@ test('CHAT_TOOLS=0 bypasses planning entirely', async () => {
   expect(text).toContain('event: token');
   expect(text).toContain('event: done');
   expect(text).not.toContain('event: tool');
+});
+
+test('Phloem chat requires a valid safety verdict before retrieval', async () => {
+  const env = makeEnv('1');
+  env.PHLOEM_BASE_URL = 'https://phloem.test/v1';
+  env.PHLOEM_API_KEY = 'test-phloem-key';
+  env.NIM_SAFETY_MODEL = 'safeguard-model';
+  env.CORPUS_INDEX.query = async () => { throw new Error('Safety gate was bypassed'); };
+
+  safeguardReply = 'Verdict unavailable';
+  const unknown = await handleChat(makeRequest('literary question'), env, fakeCtx);
+  expect(unknown.status).toBe(503);
+  expect(await unknown.json()).toEqual({ error: 'safety_check_unavailable' });
+
+  safeguardReply = '{"violation":1}';
+  const refused = await handleChat(makeRequest('moderation fixture'), env, fakeCtx);
+  expect(await refused.text()).toContain('event: refusal');
+  expect(streamRequests).toHaveLength(0);
 });
 
 test('no-tool-call planning → SSE output identical to flag-off', async () => {
@@ -219,6 +247,9 @@ test('tool-call path executes corpus_search and appends results to context', asy
   expect(finalUser).toContain('Additional retrieval results from tools');
   expect(finalUser).toContain('corpus_search');
   expect(finalUser).toContain('post-a');
+  expect(finalUser).not.toContain('Private vault fixture');
+  expect(finalUser).not.toContain('Unclassified fixture');
+  expect(text).not.toContain('vault:fixture');
 });
 
 test('cap enforcement: max 3 tool calls across 2 planning rounds', async () => {

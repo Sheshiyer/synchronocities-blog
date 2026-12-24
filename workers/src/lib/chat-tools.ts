@@ -26,6 +26,7 @@
 
 import type { Env } from '../index';
 import { chatWithTools, type ChatToolCall, type ToolLoopMessage } from './nim';
+import { isPublicBlogMatch, PUBLIC_BLOG_FILTER } from './posts';
 import { runSurface, withFailOpen, type RoutingConfig } from './routing';
 
 export const MAX_TOOL_ROUNDS = 2;
@@ -272,22 +273,24 @@ async function execCorpusSearch(
     topK: 8,
     returnValues: false,
     returnMetadata: 'all',
+    filter: PUBLIC_BLOG_FILTER,
   });
-  if (knn.matches.length === 0) return { content: '{"results":[]}', count: 0 };
+  const matches = knn.matches.filter(isPublicBlogMatch);
+  if (matches.length === 0) return { content: '{"results":[]}', count: 0 };
 
-  const passages = knn.matches.map((m) => {
+  const passages = matches.map((m) => {
     const md = (m.metadata ?? {}) as Record<string, string>;
     return md.excerpt ? `${md.title ?? m.id}: ${md.excerpt}` : (md.title ?? m.id);
   });
 
   const ranked = await withFailOpen(
     runSurface('rerank.default', { query, passages, top_n: 5 }, config, { ctx }),
-    knn.matches.slice(0, 5).map((m, i) => ({ index: i, score: m.score * 10, passage: passages[i] ?? '' })),
+    matches.slice(0, 5).map((m, i) => ({ index: i, score: m.score * 10, passage: passages[i] ?? '' })),
     'chat-tools-search-rerank',
   );
 
   const results = ranked.slice(0, 5).map((r) => {
-    const match = knn.matches[r.index];
+    const match = matches[r.index];
     if (!match) return null;
     const md = (match.metadata ?? {}) as Record<string, string>;
     return {
@@ -312,18 +315,16 @@ async function execRelatedPosts(env: Env, slug: string): Promise<{ content: stri
     return { content: JSON.stringify({ error: 'slug not found in index', slug }), count: 0 };
   }
 
-  // related_posts is a blog-facing answer surface — same reasoning as
-  // routes/related.ts. corpus_search above deliberately stays unfiltered so
-  // /chat can still reason over the whole vault.
+  // Related posts share the published-blog scope of the other chat tools.
   const knn = await env.CORPUS_INDEX.query(sourceVector, {
     topK: 6,
     returnValues: false,
     returnMetadata: 'all',
-    filter: { source_type: 'blog' },
+    filter: PUBLIC_BLOG_FILTER,
   });
 
   const related = knn.matches
-    .filter((m) => m.id !== slug)
+    .filter((m) => m.id !== slug && isPublicBlogMatch(m))
     .slice(0, 5)
     .map((m) => {
       const md = (m.metadata ?? {}) as Record<string, string>;

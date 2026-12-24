@@ -28,6 +28,7 @@ import {
   chat,
   rerank,
   type ChatMessage,
+  type NimConfig,
   type RerankResult,
   type RateLimiter,
 } from './nim';
@@ -36,9 +37,7 @@ import {
 // CONFIG — what routing.ts needs from env
 // ============================================================================
 
-export interface RoutingConfig {
-  NIM_BASE_URL: string;
-  NVIDIA_API_KEY: string;
+export interface RoutingConfig extends NimConfig {
   NIM_EMBED_MODEL: string;
   NIM_CHAT_MODEL: string;
   NIM_RERANK_MODEL: string;
@@ -46,13 +45,6 @@ export interface RoutingConfig {
   NIM_SAFETY_MODEL: string;
   CORPUS_VERSION: string;
   CACHE: KVNamespace;
-
-  // Optional embedding-provider override — see NimConfig in lib/nim.ts.
-  EMBED_BASE_URL?: string;
-  EMBED_API_KEY?: string;
-  EMBED_DIMENSIONS?: string;
-  RERANK_BASE_URL?: string;
-  RERANK_API_KEY?: string;
 }
 
 // ============================================================================
@@ -148,7 +140,7 @@ export interface SurfaceInputs {
   'chat.questions': { messages: ChatMessage[] };
   'chat.cluster-label': { messages: ChatMessage[] };
   'chat.rag-answer': { messages: ChatMessage[] };
-  'chat.safety-check': { messages: ChatMessage[] };
+  'chat.safety-check': { messages: ChatMessage[]; max_tokens?: number };
   'rerank.default': { query: string; passages: string[]; top_n?: number };
 }
 
@@ -260,7 +252,8 @@ export async function runSurface<S extends SurfaceName>(
   opts: RunOptions = {},
 ): Promise<SurfaceOutputs[S]> {
   const surfaceConfig = SURFACES[surface];
-  const key = await cacheKey(surface, input, config.CORPUS_VERSION);
+  const cacheVersion = config.PHLOEM_BASE_URL ? `${config.CORPUS_VERSION}:phloem-v1` : config.CORPUS_VERSION;
+  const key = await cacheKey(surface, input, cacheVersion);
 
   // Cache read
   if (!opts.bypassCache && surfaceConfig.cacheTtlSeconds > 0) {

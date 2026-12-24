@@ -1,5 +1,5 @@
 /**
- * GET /search — semantic search across the corpus.
+ * GET /search — semantic search across the published blog.
  *
  * Pipeline:
  *   1. Embed the query via routing.embed.query surface
@@ -20,6 +20,7 @@
  */
 
 import type { Env } from '../index';
+import { isPublicBlogMatch, PUBLIC_BLOG_FILTER } from '../lib/posts';
 import { runSurface, type RoutingConfig } from '../lib/routing';
 
 const CORS_HEADERS = {
@@ -109,10 +110,11 @@ export async function handleSearch(
     topK,
     returnValues: false,
     returnMetadata: 'all',
+    filter: PUBLIC_BLOG_FILTER,
   });
 
   // Filter by threshold
-  const candidates = knn.matches.filter((m) => m.score >= threshold);
+  const candidates = knn.matches.filter((m) => isPublicBlogMatch(m) && m.score >= threshold);
   if (candidates.length === 0) {
     return Response.json(
       {
@@ -209,7 +211,7 @@ async function endpointCacheKey(
     .slice(0, 12)
     .map((b) => b.toString(16).padStart(2, '0'))
     .join('');
-  return `search:v${version}:${hex}`;
+  return `search:public-blog:v${version}:${hex}`;
 }
 
 function clamp(n: number, min: number, max: number): number {

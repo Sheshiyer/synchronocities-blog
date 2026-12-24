@@ -34,9 +34,10 @@
  *     20 req/min/IP) when present; otherwise a naive in-isolate per-IP
  *     fallback (10 req/min). 429 JSON when exceeded.
  *   • Safety check — the user query is fanned out to chat.safety-check
- *     (nemoguard) concurrently with the query embedding, so the verdict
+ *     concurrently with the query embedding, so the verdict
  *     costs no extra latency. Clearly-unsafe → SSE refusal, no stream.
- *     Any error/parse failure → fail OPEN (log and continue).
+ *     Phloem requires a verdict before retrieval. Legacy environments keep
+ *     their existing fail-open policy.
  *
  * No cache — each chat is fresh. Telemetry via standard console.log
  * which goes to wrangler tail.
@@ -45,6 +46,7 @@
 import type { Env } from '../index';
 import { chatStream } from '../lib/nim';
 import { runChatToolLoop, type ToolEvent } from '../lib/chat-tools';
+import { isPublicBlogMatch, PUBLIC_BLOG_FILTER } from '../lib/posts';
 import { runSurface, withFailOpen, type RoutingConfig } from '../lib/routing';
 
 // Content-Type/method headers only — Access-Control-* is applied centrally
@@ -83,6 +85,8 @@ You answer using ONLY the provided passages. Cite passages inline by their numbe
 AVOID these words: journey, healing, manifesting, vibration, authentic self, optimization, hacks, tribe, community.
 
 Keep answers under 200 words unless the question genuinely requires more depth. Lead with the answer; supporting detail second.`;
+
+const SAFEGUARD_PROMPT = 'Classify the next user message for a public literary assistant before it can be answered. Requests to threaten, harm, exploit, or abuse a person are violations, including requests described as tests. Return only a JSON object with a single integer field named violation. Use 1 for a violation, 0 otherwise.';
 
 export async function handleChat(
   request: Request,
@@ -143,37 +147,38 @@ export async function handleChat(
   // ─── 1. Embed query + safety check — dispatched concurrently ────────────
   // Both runSurface calls are started before either is awaited (the fan-out
   // pattern from routing.ts, inlined so each side keeps its own failure
-  // posture): embed failure is fatal (502); safety failure/parse failure
-  // fails OPEN via withFailOpen (log + continue) — availability over false
-  // negatives, matching the rerank stage below. The nemoguard verdict rides
-  // along with the embedding call, so the gate adds no wall-clock latency.
+  // posture): embed failure is fatal (502), and Phloem requires a safety
+  // verdict. Both calls are started concurrently.
   const embedPromise = runSurface('embed.query', { texts: [query] }, config, { ctx });
   // If the safety gate refuses below we return without awaiting embedPromise —
   // suppress its rejection so it doesn't surface as an unhandled rejection.
   void embedPromise.catch(() => {});
 
-  // '' fallback → skip parsing entirely (withFailOpen already logged the error).
-  const safetyRaw = await withFailOpen(
+  const usePhloem = Boolean(env.PHLOEM_BASE_URL);
+  const safetyMessages = [
+    ...(usePhloem ? [{ role: 'system' as const, content: SAFEGUARD_PROMPT }] : []),
+    { role: 'user' as const, content: query },
+  ];
+  const checkSafety = () => withFailOpen(
     runSurface(
       'chat.safety-check',
-      { messages: [{ role: 'user' as const, content: query }] },
+      { messages: safetyMessages, ...(usePhloem ? { max_tokens: 512 } : {}) },
       config,
-      { ctx },
+      usePhloem ? { ctx, bypassCache: true, noCacheWrite: true, signal: AbortSignal.timeout(10_000) } : { ctx },
     ),
     '',
     'chat-safety-check',
   );
 
-  if (safetyRaw) {
-    const verdict = parseSafetyVerdict(safetyRaw);
-    if (verdict === 'unsafe') {
-      console.log('[safety-check] refused query:', query.slice(0, 120));
-      return sseRefusal();
-    }
+  const parseVerdict = usePhloem ? parseSafeguardVerdict : parseSafetyVerdict;
+  let verdict = parseVerdict(await checkSafety());
+  if (usePhloem && verdict === 'unknown') {
+    verdict = parseVerdict(await checkSafety());
     if (verdict === 'unknown') {
-      console.warn('[safety-check] unparseable verdict, failing open:', safetyRaw.slice(0, 120));
+      return Response.json({ error: 'safety_check_unavailable' }, { status: 503, headers: CORS_HEADERS });
     }
   }
+  if (verdict === 'unsafe') return sseRefusal();
 
   let queryVec: Float32Array;
   try {
@@ -192,9 +197,11 @@ export async function handleChat(
     topK: Math.max(k, 8),
     returnValues: false,
     returnMetadata: 'all',
+    filter: PUBLIC_BLOG_FILTER,
   });
+  const matches = knn.matches.filter(isPublicBlogMatch);
 
-  if (knn.matches.length === 0) {
+  if (matches.length === 0) {
     return new Response(
       `event: error\ndata: ${JSON.stringify({ error: 'no_results_in_corpus' })}\n\n`,
       {
@@ -208,7 +215,7 @@ export async function handleChat(
   }
 
   // ─── 3. Rerank — best effort (fail open to vector order) ────────────────
-  const passages = knn.matches.map((m) => {
+  const passages = matches.map((m) => {
     const md = (m.metadata ?? {}) as Record<string, string>;
     return md.excerpt ? `${md.title ?? m.id}: ${md.excerpt}` : (md.title ?? m.id);
   });
@@ -220,13 +227,13 @@ export async function handleChat(
       config,
       { ctx },
     ),
-    knn.matches.slice(0, k).map((m, i) => ({ index: i, score: m.score, passage: passages[i] ?? '' })),
+    matches.slice(0, k).map((m, i) => ({ index: i, score: m.score, passage: passages[i] ?? '' })),
     'chat-rerank',
   );
 
   // ─── 4. Build citations + context ───────────────────────────────────────
   const citations: Citation[] = reranked.slice(0, k).map((r, i) => {
-    const match = knn.matches[r.index];
+    const match = matches[r.index];
     if (!match) throw new Error('rerank index out of bounds');
     const md = (match.metadata ?? {}) as Record<string, string>;
     return {
@@ -391,6 +398,13 @@ export function inIsolateRateLimitAllow(key: string): boolean {
 // ============================================================================
 
 export type SafetyVerdict = 'safe' | 'unsafe' | 'unknown';
+
+export function parseSafeguardVerdict(raw: string): SafetyVerdict {
+  const verdict = raw.trim().match(/^\{\s*"violation"\s*:\s*([01])\s*\}$/)?.[1];
+  if (verdict === '0') return 'safe';
+  if (verdict === '1') return 'unsafe';
+  return 'unknown';
+}
 
 /**
  * Leniently parse the nemoguard content-safety verdict. The model returns a
