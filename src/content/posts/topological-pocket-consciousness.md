@@ -31,7 +31,7 @@ llm:
 `Runtime Version: 1.0.0`
 
 > "Consciousness does not move through spacetime. Spacetime moves through consciousness. The topology is inverted."
-> — Noetic Field Notes
+> — house epigraph, written for this series
 
 Read that epigraph as the house model's poetry, not as a finding. This essay keeps the image — the *topological pocket* — and rebuilds what it is allowed to mean. The title stays; the claim inside it changes. Nothing here shows consciousness bending spacetime, and Lorentz invariance does not break where consciousness begins. What survives is more useful: a disciplined metaphor for the moments when the usual shape of awareness deforms, and a clear account of where the metaphor stops.
 

@@ -49,7 +49,7 @@ But this time... there was no anxiety. No tremble.
 
 Just the quiet awareness that something had **completed**.
 
-And then, with perfect cosmic timing — on **May 11th, 2025**, **24 hours before my flight out of Thailand**, the Earth... **shook again**.
+And then, with perfect cosmic timing — on **May 11th, 2025**, **24 hours before my flight out of Thailand**, the Earth... **shook again**. That day's recorded earthquake was M5.9 in northern Sumatra, felt in Penang. I cannot prove what moved in that Bangkok room; I only know what I felt, and I leave it at that.
 
 ## Seismic Goodbye: A Gentle Bow from the Below
 

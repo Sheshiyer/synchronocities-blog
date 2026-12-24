@@ -29,7 +29,7 @@ llm:
 > *Alignment note: what follows is a labelled analogy, held up to the light — not an identity. Where the mathematics is real, it is named as mathematics; where the chart tradition is doing its own work, it is named as tradition. The code is kept entire as an encoding exercise: it shows what the analogy would look like if you built it, not that the seers built it.*
 
 > "Chaos is not disorder. It is order so complex that it appears random to observers locked in lower-dimensional projections."
-> — Phase Space Field Notes
+> — house epigraph, written for this series
 
 ## Two Systems, One Architecture
 

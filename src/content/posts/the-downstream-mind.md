@@ -499,7 +499,7 @@ Not by telling people they need to be more upstream. By engineering the discover
 
 ---
 
-*Sources, by kind. Empirical: neuroscience of prediction error and dopamine signaling (Schultz et al., 1997; Montague & Berns, 2002) and research on variable reward schedules — these support the prediction-error claims and nothing about marketing by themselves. Interpretive: Jean Gebser's consciousness structures (*The Ever-Present Origin*) and Michael Tsarion's symbolic literacy (*Symbolic Literacy*, *The Inner Zodiac*), borrowed as lenses; quotations to be verified against editions. House model: the Muse-Endocrine and Nine Registers correspondence tables, the Vine of Determinism from the Somatic Canticles, and the Easter Egg Economy itself — proposals to test in lived and commercial consequence, not findings. The decoder ring is in the manga. You'll know it when you find it.*
+*Sources, by kind. Empirical: neuroscience of prediction error and dopamine signaling (Schultz et al., 1997; Montague & Berns, 2002) and research on variable reward schedules — these support the prediction-error claims and nothing about marketing by themselves. Interpretive: Jean Gebser's consciousness structures (*The Ever-Present Origin*) and Michael Tsarion's symbolic literacy (*Symbolic Literacy*, *The Inner Zodiac*), borrowed as lenses; quotations verified 2026-12-19 against the author's texts at michaeltsarion.com (Symbolic Literacy; The Inner Zodiac). House model: the Muse-Endocrine and Nine Registers correspondence tables, the Vine of Determinism from the Somatic Canticles, and the Easter Egg Economy itself — proposals to test in lived and commercial consequence, not findings. The decoder ring is in the manga. You'll know it when you find it.*
 
 ---
 

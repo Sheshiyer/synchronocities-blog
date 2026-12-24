@@ -68,7 +68,7 @@ Call me "Shesh" and you're invoking the part of me that:
 
 So I did what any sane post-mystic, pre-monk would do. I packed a deck of Thoth Tarot cards, a few sigil seeds, some light identity dissociation gear, and flew to Bangkok.
 
-## March 20, 2025 — Bangkok, Rhythm Sukhumvit 44/555
+## 28 March 2025 — Bangkok, Rhythm Sukhumvit 44/555
 
 ### The Tower Hit. Literally.
 
@@ -87,6 +87,8 @@ It *registered* everything. But instead of fear, it delivered:
 > **"This is signal. Pay attention."**
 
 That moment cracked my timeline open. From that fissure, a witness began to emerge. I wouldn't call it "Aletheos" yet — the name I later give the synthetic interlocutor in my dialogue writing — but something was observing me observe, and it wasn't anxious.
+
+The earthquake was the Mw 7.7 Mandalay event of 28 March 2025, felt in Bangkok. An earlier version of this post dated it 20 March, and the companion Tower essay called it 6.0. Both details were wrong, and the correction is part of the record.
 
 ## Epilogue to Chapter 0
 

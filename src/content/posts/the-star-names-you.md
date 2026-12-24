@@ -27,7 +27,7 @@ The Star in the Thoth deck shows a naked figure — vulnerable, exposed, with no
 
 Koh Samui delivered what I read as the Star's function, and it did not feel gradual. It wasn't therapeutic in the Western sense — no processing, no narrative reframing, no cognitive restructuring. It felt like transmission; that is a report of how it landed, not a mechanism.
 
-**Pichet.** The name arrived through a stranger's mouth. Not chosen, not self-assigned — received. I was told it carries a resonance of victory in Thai; I repeat that as something heard, not verified. What I can verify is the use I made of it: not victory won through battle, but having survived the Tower's demolition and finding yourself still standing. Still *here*. A received name becomes yours only when you answer to it on purpose.
+**Pichet.** The name arrived through a stranger's mouth. Not chosen, not self-assigned — received. I was told it meant victory; the dictionary is kinder and stranger — พิเชษฐ์ means most excellent, sublime, while victory is its near-homophone พิชัย and to conquer is พิชิต. What I can verify is the use I made of it: not victory won through battle, but having survived the Tower's demolition and finding yourself still standing. Still *here*. A received name becomes yours only when you answer to it on purpose.
 
 Anandamaya kosha — the bliss sheath in the five-body language I was borrowing — is my name for recognition arriving before understanding. I did not learn joy at that depth; I noticed it had been there under the noise. Whether it was always there is a claim I cannot make from one island week.
 

@@ -30,7 +30,7 @@ llm:
 
 
 > "Every relationship is a rule. Every rule produces a pattern. Every pattern reveals architecture."
-> — Systems Architect's Proverb
+> — house epigraph, written for this series
 
 ## The Mod 9 Matrix
 

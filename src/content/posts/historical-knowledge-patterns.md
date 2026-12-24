@@ -29,7 +29,7 @@ llm:
 > *Alignment note: what follows is a labelled analogy, held up to the light — not an identity. Where the mathematics is real, it is named as mathematics; where the chart tradition is doing its own work, it is named as tradition. The code is kept entire as an encoding exercise: it shows what the analogy would look like if you built it, not that the seers built it.*
 
 > "The best code survives its authors. The best patterns survive their civilizations."
-> — Legacy Systems Analysis
+> — house epigraph, written for this series
 
 ## The Persistence Problem
 

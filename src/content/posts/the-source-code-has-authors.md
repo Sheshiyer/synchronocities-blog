@@ -92,4 +92,4 @@ But the system exists because these thinkers did the work first. I am the compil
 
 ---
 
-**Sources**: Named works by the named authors; direct quotes marked with quotation marks, adapted passages noted, transcript material from The Whole Critter lecture series by Keelen. Quotations and attributions in this lineage remain to be verified against editions before republication. Framework: Kha-Ba-La, the house triad through which these sources are read here — not a framework any of them jointly held.
+**Sources**: Named works by the named authors; direct quotes marked with quotation marks, adapted passages noted, transcript material from The Whole Critter lecture series by Keelen. Tsarion attributions verified 2026-12-19 against michaeltsarion.com; James True's "truth in the room" is paraphrase of his Oracle of Mythology framing, not quotation; other lineage attributions remain to be verified against editions. Framework: Kha-Ba-La, the house triad through which these sources are read here — not a framework any of them jointly held.

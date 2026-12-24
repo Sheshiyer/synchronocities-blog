@@ -27,7 +27,7 @@ llm:
 `Runtime Version: 1.0.0`
 
 > "Theory without implementation is philosophy. Implementation without theory is hacking. Both are necessary."
-> — Engineering Meditation
+> — house epigraph, written for this series
 
 ## System Architecture
 

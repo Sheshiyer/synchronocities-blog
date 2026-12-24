@@ -103,7 +103,7 @@ Just like the **World card (Tarot XXI)** — the final gate — four guardians a
 | Creature | Phase | Archetype | Register |
 |----------|-------|-----------|----------|
 | **The Eagle** | Bangkok | The Tower vision, the quake, the seer | Kha — the witness forged in rupture |
-| **The Lion** | Samui | The mended heart, the name "Pichet", the gentle conqueror | Ba — the body learning to trust again |
+| **The Lion** | Samui | The mended heart, the name "Pichet", the gentle conqueror (a house epithet I kept, not a translation of the name) | Ba — the body learning to trust again |
 | **The Bull** | Phangan | The emotional grounding, the lunar reflection in still water | La — the weight that held, the drag of the old ground |
 | **The Human** | Chiang Mai + Pai | The silent walker, the hermit reborn, the one who remembers | Kha-Ba-La — the triad nested in one form |
 

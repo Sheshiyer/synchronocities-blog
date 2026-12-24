@@ -50,7 +50,7 @@ llm:
 `Runtime Version: 1.0.0`
 
 > "A single pattern in isolation is a curiosity. The same pattern appearing across three domains is a question. Across six, it is a research programme — not yet a law."
-> — Cross-Domain Pattern Analysis
+> — house epigraph, written for this series
 
 ## The Problem of Fragmented Knowledge
 

@@ -1,7 +1,7 @@
 ---
 title: Endocrine-Constellation Transcript
 date: 2026-03-01T00:00:00.000Z
-excerpt: A deep analysis of the James True transmission on endocrine-constellation correspondences — mapping nine hormones to nine constellations through the Nine Registers framework — a proposed correspondence system, presented here as a hypothesis to test against lived tracking, not as established physiology.
+excerpt: A deep analysis of an endocrine-constellation correspondence table built in the wake of James True's mythology-and-physiology streams — mapping nine hormones to nine constellations through the Nine Registers framework — a proposed correspondence system, presented here as a hypothesis to test against lived tracking, not as established physiology.
 featured_image: /cards/sync-constellation-transcript.webp
 tags:
   - enneagram
@@ -23,7 +23,7 @@ llm:
 
 # Endocrine-Constellation Transcript
 
-James True operates in a register that most content creators avoid: the space between mythology and physiology where neither discipline has full jurisdiction. His transmission on endocrine-constellation patterns — part of a broader stream exploring the Eye of Horus, placental narratives, and ancient perception frameworks — provides the raw material for a correspondence system that deserves formal documentation.
+James True operates in a register that most content creators avoid: the space between mythology and physiology where neither discipline has full jurisdiction. His streams on mythology and physiology — part of a broader stream exploring the Eye of Horus, placental narratives, and ancient perception frameworks — provide the raw material for a correspondence system that deserves formal documentation; the nine-fold table itself is this series' synthesis, not a transmission I can pin to him.
 
 This is that documentation. Not a transcript in the literal sense, but a structured extraction of the signal from the noise.
 

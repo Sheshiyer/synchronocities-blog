@@ -33,4 +33,4 @@ What loosened here, I read through Ketu — the south node of the moon, the poin
 
 The anandamaya kosha recognizes what remains after Ketu's surgery: not emptiness, but the *bliss of unburdening*. The joy that arrives when you stop carrying weight you forgot wasn't yours.
 
-I was told Pai carries a sense of *creative* — I repeat it as something heard, not verified. The Aeon creates by destroying the calendar. What comes after isn't the next day. It's the first day of a different epoch.
+I was told in Pai that the name carries a sense of *creative*; I repeat that as something heard, because the record says otherwise — ปาย is standardly derived from *phlai*, a young male elephant, in the town's founding legend, and Thai *pai* (ไป) simply means to go. The Aeon creates by destroying the calendar; it does not need a false etymology to do it.

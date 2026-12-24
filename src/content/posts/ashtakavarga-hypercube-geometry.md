@@ -30,7 +30,7 @@ llm:
 > *Alignment note: what follows is a labelled analogy, held up to the light — not an identity. Where the mathematics is real, it is named as mathematics; where the chart tradition is doing its own work, it is named as tradition. The code is kept entire as an encoding exercise: it shows what the analogy would look like if you built it, not that the seers built it.*
 
 > "The difference between a square and a cube is one dimension. The difference between perception and understanding is seven more."
-> — Geometric Meditation Notes
+> — house epigraph, written for this series
 
 ## Binary States in Sacred Mathematics
 

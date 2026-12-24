@@ -35,3 +35,5 @@ The Tower card in the Thoth deck shows a mouth of flame consuming a fortress. I 
 Bangkok Round One ended as it began — with the earth moving beneath stable-seeming ground. I made bookends of the shaking; the body had registered rupture before the mind could name it, and naming it a departure was the first act of authorship after it.
 
 A rupture does not begin a spiral by itself. It only removes the floor. What begins anything is what I do on the way down — fall, or *jump*, and then build at ground level rather than re-enter the prison and call it shelter.
+
+For the record: 28 March 2025, Mw 7.7 near Mandalay, felt in Bangkok. The number was never the Tower's; it is the seismologists', and I give it back to them.

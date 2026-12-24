@@ -30,7 +30,7 @@ llm:
 > *Alignment note: what follows is a labelled analogy, held up to the light — not an identity. Where the mathematics is real, it is named as mathematics; where the chart tradition is doing its own work, it is named as tradition. The code is kept entire as an encoding exercise: it shows what the analogy would look like if you built it, not that the seers built it.*
 
 > "A planet's strength is not a number. It is a vector in six-dimensional space — and vectors, unlike scalars, have direction."
-> — Field Coherence Manual
+> — house epigraph, written for this series
 
 ## Six Dimensions of Planetary Strength
 

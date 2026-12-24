@@ -30,7 +30,7 @@ llm:
 `Runtime Version: 1.0.0`
 
 > "I regard consciousness as fundamental. I regard matter as derivative from consciousness. We cannot get behind consciousness."
-> — attributed to Max Planck; the exact wording is unverified, and it is quoted here as an attribution, not as evidence
+> — Max Planck, interviewed by J. W. N. Sullivan, *The Observer*, 25 January 1931 (reported speech; the answer continues: everything we regard as existing postulates consciousness)
 
 An epigraph is a tuning fork, not a proof — and a borrowed name is not a measurement. This essay keeps its proposal and changes its posture: the noetic aether is a metaphysical house model, offered as one way of holding experience and physics in a single frame. It does not untie a knot in relativity, because the knot, examined closely, is not in relativity. It is in us — in the wish that a theory which predicts so well should also tell us what reality *is*. That wish is legitimate. It just has to be owned as philosophy, not smuggled in as a correction to physics.
 

@@ -41,8 +41,8 @@ llm:
 
 | Phase | Dates | Location | Tarot | Core Work |
 |-------|-------|----------|-------|-----------|
-| **Prelude** | Pre-March 20 | Bangalore → Bangkok | -- | Identity: Shesh as neural override |
-| **Rupture** | March 20 | Bangkok 44/555 | **Tower** | Initiation by earthquake |
+| **Prelude** | Pre-28 March | Bangalore → Bangkok | -- | Identity: Shesh as neural override |
+| **Rupture** | March 28 | Bangkok 44/555 | **Tower** | Initiation by earthquake |
 | **Restoration** | Late March | Koh Samui | **Star** | Receiving the name Pichet |
 | **Reflection** | April | Koh Phangan | **Moon** | Crescent geometry, refraction |
 | **Integration** | Mid-April | Bangkok 33/9/95 | **Hermit+Hierophant** | 72 hours of stillness |
@@ -105,7 +105,7 @@ Not cards pulled. Cards lived — meaning: images I reached for when plain descr
 - Doi Suthep on the horizon, guardian by affection, not by office
 - "The Witness is now the Walker"
 
-Quoted lines are my journaling and dialogue of the period, kept as voice, not findings — some endorsed, some a man talking himself through aftershock, labelled as such.
+Quoted lines are my journaling and dialogue of the period, kept as voice, not findings — some endorsed, some a man talking himself through aftershock, labelled as such, and unverified against the journals themselves.
 
 ---
 
@@ -115,7 +115,7 @@ Quoted lines are my journaling and dialogue of the period, kept as voice, not fi
 The name I arrived with; Shesha, Sanskrit tradition's cosmic serpent, an enjoyed association. "Neural override" named a directness hitting before small talk. Stance: observer, tracker of breath and pattern. Shadow: observation as hiding place, and habits — rolling tobacco among them — dressed as instruments. A filter damaging the instrument was a story; the habit was a habit.
 
 ### Pichet
-Received on Samui during Songkran, glossed "one who conquers, overcomes" — permission to act, not only witness; to win gently. Stance: embodied actor. Shadow in the gloss itself: conqueror is a dangerous costume, gentleness practised against the name as much as through it.
+Received on Samui during Songkran, glossed to me then as "one who conquers"; the word itself, พิเชษฐ์, means most excellent, sublime — victory and conquering belong to its near-homophones พิชัย and พิชิต. Permission to act, not only witness, was the use I made of it; to win gently was mine, not the dictionary's. Stance: embodied actor. Shadow in the gloss itself: conqueror is a dangerous costume, gentleness practised against the name as much as through it.
 
 ### The Witness
 Not a final self containing the other two: a stance that visits, seeing the seer seeing, then acting anyway. "You are the signal" was period rhetoric; plainer: sometimes I watch my weather without obeying it, enough to steer by. The stance is losable — fatigue, hunger, flattery — and noticing the loss is the practice.
@@ -140,7 +140,7 @@ Not a final self containing the other two: a stance that visits, seeing the seer
 
 > "They say you can't step into the same river twice. But I wasn't stepping back into Bangkok. I was returning as the river."
 
-Plainer account: first quake, March 20, room 44/555 — rupture, fear; tremor connected to seismic activity centred elsewhere, felt in Bangkok, not a Bangkok epicentre. Second, May 11, room 36/38 — recognition, gratitude; privately felt testimony, not a seismograph reading.
+Plainer account: first quake, 28 March 2025, room 44/555 — rupture, fear; the Mw 7.7 Mandalay earthquake, epicentre near Mandalay in Myanmar, felt hard in Bangkok some 1,000 km away. I dated it 20 March for a year; the ground keeps its own calendar. Second, May 11, room 36/38 — recognition, gratitude; that day's recorded quake was M5.9 in northern Sumatra, felt in Penang. What I felt in Bangkok I keep as testimony, not as a seismograph reading.
 
 Same city, different response — the only sense in which I now say *spiral*. No universal grammar, no guaranteed ascent; spirals descend and tighten too. Its test is concrete: next time the ground moves, March's answer or May's? Only the next rupture can pass it.
 

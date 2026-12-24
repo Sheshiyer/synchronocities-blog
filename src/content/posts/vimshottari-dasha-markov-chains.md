@@ -30,7 +30,7 @@ llm:
 
 
 > "The universe does not roll dice — it runs deterministic state machines with stochastic sub-processes."
-> — Pattern Recognition Protocol
+> — house epigraph, written for this series
 
 ## The Original State Machine
 
